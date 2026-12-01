@@ -40,7 +40,28 @@
           "/preparaciones/entrantes/wide/sheet-15.webp",
           "/preparaciones/entrantes/wide/sheet-16.webp"
         ],
-        "anchors": "/preparaciones/entrantes/wide/anchors.webp"
+        "anchors": "/preparaciones/entrantes/wide/anchors.webp",
+        "motion": {
+          "width": 256,
+          "height": 160,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/entrantes/wide/overview.webp",
+            "width": 112,
+            "height": 70,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/entrantes/wide/motion-00.webp",
+            "/preparaciones/entrantes/wide/motion-01.webp",
+            "/preparaciones/entrantes/wide/motion-02.webp",
+            "/preparaciones/entrantes/wide/motion-03.webp",
+            "/preparaciones/entrantes/wide/motion-04.webp",
+            "/preparaciones/entrantes/wide/motion-05.webp"
+          ]
+        }
       },
       "portrait": {
         "width": 352,
@@ -65,7 +86,28 @@
           "/preparaciones/entrantes/portrait/sheet-15.webp",
           "/preparaciones/entrantes/portrait/sheet-16.webp"
         ],
-        "anchors": "/preparaciones/entrantes/portrait/anchors.webp"
+        "anchors": "/preparaciones/entrantes/portrait/anchors.webp",
+        "motion": {
+          "width": 160,
+          "height": 200,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/entrantes/portrait/overview.webp",
+            "width": 80,
+            "height": 100,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/entrantes/portrait/motion-00.webp",
+            "/preparaciones/entrantes/portrait/motion-01.webp",
+            "/preparaciones/entrantes/portrait/motion-02.webp",
+            "/preparaciones/entrantes/portrait/motion-03.webp",
+            "/preparaciones/entrantes/portrait/motion-04.webp",
+            "/preparaciones/entrantes/portrait/motion-05.webp"
+          ]
+        }
       },
       "anchorStep": 32
     }
@@ -110,7 +152,28 @@
           "/preparaciones/bocadillos-montaditos/wide/sheet-14.webp",
           "/preparaciones/bocadillos-montaditos/wide/sheet-15.webp"
         ],
-        "anchors": "/preparaciones/bocadillos-montaditos/wide/anchors.webp"
+        "anchors": "/preparaciones/bocadillos-montaditos/wide/anchors.webp",
+        "motion": {
+          "width": 256,
+          "height": 160,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/bocadillos-montaditos/wide/overview.webp",
+            "width": 112,
+            "height": 70,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/bocadillos-montaditos/wide/motion-00.webp",
+            "/preparaciones/bocadillos-montaditos/wide/motion-01.webp",
+            "/preparaciones/bocadillos-montaditos/wide/motion-02.webp",
+            "/preparaciones/bocadillos-montaditos/wide/motion-03.webp",
+            "/preparaciones/bocadillos-montaditos/wide/motion-04.webp",
+            "/preparaciones/bocadillos-montaditos/wide/motion-05.webp"
+          ]
+        }
       },
       "portrait": {
         "width": 352,
@@ -134,7 +197,28 @@
           "/preparaciones/bocadillos-montaditos/portrait/sheet-14.webp",
           "/preparaciones/bocadillos-montaditos/portrait/sheet-15.webp"
         ],
-        "anchors": "/preparaciones/bocadillos-montaditos/portrait/anchors.webp"
+        "anchors": "/preparaciones/bocadillos-montaditos/portrait/anchors.webp",
+        "motion": {
+          "width": 160,
+          "height": 200,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/bocadillos-montaditos/portrait/overview.webp",
+            "width": 80,
+            "height": 100,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/bocadillos-montaditos/portrait/motion-00.webp",
+            "/preparaciones/bocadillos-montaditos/portrait/motion-01.webp",
+            "/preparaciones/bocadillos-montaditos/portrait/motion-02.webp",
+            "/preparaciones/bocadillos-montaditos/portrait/motion-03.webp",
+            "/preparaciones/bocadillos-montaditos/portrait/motion-04.webp",
+            "/preparaciones/bocadillos-montaditos/portrait/motion-05.webp"
+          ]
+        }
       },
       "anchorStep": 32
     }
@@ -178,7 +262,27 @@
           "/preparaciones/sandwiches/wide/sheet-13.webp",
           "/preparaciones/sandwiches/wide/sheet-14.webp"
         ],
-        "anchors": "/preparaciones/sandwiches/wide/anchors.webp"
+        "anchors": "/preparaciones/sandwiches/wide/anchors.webp",
+        "motion": {
+          "width": 256,
+          "height": 160,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/sandwiches/wide/overview.webp",
+            "width": 112,
+            "height": 70,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/sandwiches/wide/motion-00.webp",
+            "/preparaciones/sandwiches/wide/motion-01.webp",
+            "/preparaciones/sandwiches/wide/motion-02.webp",
+            "/preparaciones/sandwiches/wide/motion-03.webp",
+            "/preparaciones/sandwiches/wide/motion-04.webp"
+          ]
+        }
       },
       "portrait": {
         "width": 352,
@@ -201,7 +305,27 @@
           "/preparaciones/sandwiches/portrait/sheet-13.webp",
           "/preparaciones/sandwiches/portrait/sheet-14.webp"
         ],
-        "anchors": "/preparaciones/sandwiches/portrait/anchors.webp"
+        "anchors": "/preparaciones/sandwiches/portrait/anchors.webp",
+        "motion": {
+          "width": 160,
+          "height": 200,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/sandwiches/portrait/overview.webp",
+            "width": 80,
+            "height": 100,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/sandwiches/portrait/motion-00.webp",
+            "/preparaciones/sandwiches/portrait/motion-01.webp",
+            "/preparaciones/sandwiches/portrait/motion-02.webp",
+            "/preparaciones/sandwiches/portrait/motion-03.webp",
+            "/preparaciones/sandwiches/portrait/motion-04.webp"
+          ]
+        }
       },
       "anchorStep": 32
     }
@@ -245,7 +369,27 @@
           "/preparaciones/hamburguesas/wide/sheet-13.webp",
           "/preparaciones/hamburguesas/wide/sheet-14.webp"
         ],
-        "anchors": "/preparaciones/hamburguesas/wide/anchors.webp"
+        "anchors": "/preparaciones/hamburguesas/wide/anchors.webp",
+        "motion": {
+          "width": 256,
+          "height": 160,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/hamburguesas/wide/overview.webp",
+            "width": 112,
+            "height": 70,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/hamburguesas/wide/motion-00.webp",
+            "/preparaciones/hamburguesas/wide/motion-01.webp",
+            "/preparaciones/hamburguesas/wide/motion-02.webp",
+            "/preparaciones/hamburguesas/wide/motion-03.webp",
+            "/preparaciones/hamburguesas/wide/motion-04.webp"
+          ]
+        }
       },
       "portrait": {
         "width": 352,
@@ -268,7 +412,27 @@
           "/preparaciones/hamburguesas/portrait/sheet-13.webp",
           "/preparaciones/hamburguesas/portrait/sheet-14.webp"
         ],
-        "anchors": "/preparaciones/hamburguesas/portrait/anchors.webp"
+        "anchors": "/preparaciones/hamburguesas/portrait/anchors.webp",
+        "motion": {
+          "width": 160,
+          "height": 200,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/hamburguesas/portrait/overview.webp",
+            "width": 80,
+            "height": 100,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/hamburguesas/portrait/motion-00.webp",
+            "/preparaciones/hamburguesas/portrait/motion-01.webp",
+            "/preparaciones/hamburguesas/portrait/motion-02.webp",
+            "/preparaciones/hamburguesas/portrait/motion-03.webp",
+            "/preparaciones/hamburguesas/portrait/motion-04.webp"
+          ]
+        }
       },
       "anchorStep": 32
     }
@@ -312,7 +476,27 @@
           "/preparaciones/gratinados/wide/sheet-13.webp",
           "/preparaciones/gratinados/wide/sheet-14.webp"
         ],
-        "anchors": "/preparaciones/gratinados/wide/anchors.webp"
+        "anchors": "/preparaciones/gratinados/wide/anchors.webp",
+        "motion": {
+          "width": 256,
+          "height": 160,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/gratinados/wide/overview.webp",
+            "width": 112,
+            "height": 70,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/gratinados/wide/motion-00.webp",
+            "/preparaciones/gratinados/wide/motion-01.webp",
+            "/preparaciones/gratinados/wide/motion-02.webp",
+            "/preparaciones/gratinados/wide/motion-03.webp",
+            "/preparaciones/gratinados/wide/motion-04.webp"
+          ]
+        }
       },
       "portrait": {
         "width": 352,
@@ -335,7 +519,27 @@
           "/preparaciones/gratinados/portrait/sheet-13.webp",
           "/preparaciones/gratinados/portrait/sheet-14.webp"
         ],
-        "anchors": "/preparaciones/gratinados/portrait/anchors.webp"
+        "anchors": "/preparaciones/gratinados/portrait/anchors.webp",
+        "motion": {
+          "width": 160,
+          "height": 200,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/gratinados/portrait/overview.webp",
+            "width": 80,
+            "height": 100,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/gratinados/portrait/motion-00.webp",
+            "/preparaciones/gratinados/portrait/motion-01.webp",
+            "/preparaciones/gratinados/portrait/motion-02.webp",
+            "/preparaciones/gratinados/portrait/motion-03.webp",
+            "/preparaciones/gratinados/portrait/motion-04.webp"
+          ]
+        }
       },
       "anchorStep": 32
     }
@@ -382,7 +586,28 @@
           "/preparaciones/pizzas/wide/sheet-16.webp",
           "/preparaciones/pizzas/wide/sheet-17.webp"
         ],
-        "anchors": "/preparaciones/pizzas/wide/anchors.webp"
+        "anchors": "/preparaciones/pizzas/wide/anchors.webp",
+        "motion": {
+          "width": 256,
+          "height": 160,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/pizzas/wide/overview.webp",
+            "width": 112,
+            "height": 70,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/pizzas/wide/motion-00.webp",
+            "/preparaciones/pizzas/wide/motion-01.webp",
+            "/preparaciones/pizzas/wide/motion-02.webp",
+            "/preparaciones/pizzas/wide/motion-03.webp",
+            "/preparaciones/pizzas/wide/motion-04.webp",
+            "/preparaciones/pizzas/wide/motion-05.webp"
+          ]
+        }
       },
       "portrait": {
         "width": 352,
@@ -408,7 +633,28 @@
           "/preparaciones/pizzas/portrait/sheet-16.webp",
           "/preparaciones/pizzas/portrait/sheet-17.webp"
         ],
-        "anchors": "/preparaciones/pizzas/portrait/anchors.webp"
+        "anchors": "/preparaciones/pizzas/portrait/anchors.webp",
+        "motion": {
+          "width": 160,
+          "height": 200,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/pizzas/portrait/overview.webp",
+            "width": 80,
+            "height": 100,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/pizzas/portrait/motion-00.webp",
+            "/preparaciones/pizzas/portrait/motion-01.webp",
+            "/preparaciones/pizzas/portrait/motion-02.webp",
+            "/preparaciones/pizzas/portrait/motion-03.webp",
+            "/preparaciones/pizzas/portrait/motion-04.webp",
+            "/preparaciones/pizzas/portrait/motion-05.webp"
+          ]
+        }
       },
       "anchorStep": 32
     }
@@ -452,7 +698,27 @@
           "/preparaciones/platos/wide/sheet-13.webp",
           "/preparaciones/platos/wide/sheet-14.webp"
         ],
-        "anchors": "/preparaciones/platos/wide/anchors.webp"
+        "anchors": "/preparaciones/platos/wide/anchors.webp",
+        "motion": {
+          "width": 256,
+          "height": 160,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/platos/wide/overview.webp",
+            "width": 112,
+            "height": 70,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/platos/wide/motion-00.webp",
+            "/preparaciones/platos/wide/motion-01.webp",
+            "/preparaciones/platos/wide/motion-02.webp",
+            "/preparaciones/platos/wide/motion-03.webp",
+            "/preparaciones/platos/wide/motion-04.webp"
+          ]
+        }
       },
       "portrait": {
         "width": 352,
@@ -475,7 +741,27 @@
           "/preparaciones/platos/portrait/sheet-13.webp",
           "/preparaciones/platos/portrait/sheet-14.webp"
         ],
-        "anchors": "/preparaciones/platos/portrait/anchors.webp"
+        "anchors": "/preparaciones/platos/portrait/anchors.webp",
+        "motion": {
+          "width": 160,
+          "height": 200,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/platos/portrait/overview.webp",
+            "width": 80,
+            "height": 100,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/platos/portrait/motion-00.webp",
+            "/preparaciones/platos/portrait/motion-01.webp",
+            "/preparaciones/platos/portrait/motion-02.webp",
+            "/preparaciones/platos/portrait/motion-03.webp",
+            "/preparaciones/platos/portrait/motion-04.webp"
+          ]
+        }
       },
       "anchorStep": 32
     }
@@ -519,7 +805,27 @@
           "/preparaciones/platos-por-encargo/wide/sheet-13.webp",
           "/preparaciones/platos-por-encargo/wide/sheet-14.webp"
         ],
-        "anchors": "/preparaciones/platos-por-encargo/wide/anchors.webp"
+        "anchors": "/preparaciones/platos-por-encargo/wide/anchors.webp",
+        "motion": {
+          "width": 256,
+          "height": 160,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/platos-por-encargo/wide/overview.webp",
+            "width": 112,
+            "height": 70,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/platos-por-encargo/wide/motion-00.webp",
+            "/preparaciones/platos-por-encargo/wide/motion-01.webp",
+            "/preparaciones/platos-por-encargo/wide/motion-02.webp",
+            "/preparaciones/platos-por-encargo/wide/motion-03.webp",
+            "/preparaciones/platos-por-encargo/wide/motion-04.webp"
+          ]
+        }
       },
       "portrait": {
         "width": 352,
@@ -542,7 +848,27 @@
           "/preparaciones/platos-por-encargo/portrait/sheet-13.webp",
           "/preparaciones/platos-por-encargo/portrait/sheet-14.webp"
         ],
-        "anchors": "/preparaciones/platos-por-encargo/portrait/anchors.webp"
+        "anchors": "/preparaciones/platos-por-encargo/portrait/anchors.webp",
+        "motion": {
+          "width": 160,
+          "height": 200,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/platos-por-encargo/portrait/overview.webp",
+            "width": 80,
+            "height": 100,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/platos-por-encargo/portrait/motion-00.webp",
+            "/preparaciones/platos-por-encargo/portrait/motion-01.webp",
+            "/preparaciones/platos-por-encargo/portrait/motion-02.webp",
+            "/preparaciones/platos-por-encargo/portrait/motion-03.webp",
+            "/preparaciones/platos-por-encargo/portrait/motion-04.webp"
+          ]
+        }
       },
       "anchorStep": 32
     }
@@ -588,7 +914,28 @@
           "/preparaciones/postres/wide/sheet-15.webp",
           "/preparaciones/postres/wide/sheet-16.webp"
         ],
-        "anchors": "/preparaciones/postres/wide/anchors.webp"
+        "anchors": "/preparaciones/postres/wide/anchors.webp",
+        "motion": {
+          "width": 256,
+          "height": 160,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/postres/wide/overview.webp",
+            "width": 112,
+            "height": 70,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/postres/wide/motion-00.webp",
+            "/preparaciones/postres/wide/motion-01.webp",
+            "/preparaciones/postres/wide/motion-02.webp",
+            "/preparaciones/postres/wide/motion-03.webp",
+            "/preparaciones/postres/wide/motion-04.webp",
+            "/preparaciones/postres/wide/motion-05.webp"
+          ]
+        }
       },
       "portrait": {
         "width": 352,
@@ -613,7 +960,28 @@
           "/preparaciones/postres/portrait/sheet-15.webp",
           "/preparaciones/postres/portrait/sheet-16.webp"
         ],
-        "anchors": "/preparaciones/postres/portrait/anchors.webp"
+        "anchors": "/preparaciones/postres/portrait/anchors.webp",
+        "motion": {
+          "width": 160,
+          "height": 200,
+          "columns": 6,
+          "rows": 4,
+          "overview": {
+            "url": "/preparaciones/postres/portrait/overview.webp",
+            "width": 80,
+            "height": 100,
+            "step": 2,
+            "columns": 4
+          },
+          "sheets": [
+            "/preparaciones/postres/portrait/motion-00.webp",
+            "/preparaciones/postres/portrait/motion-01.webp",
+            "/preparaciones/postres/portrait/motion-02.webp",
+            "/preparaciones/postres/portrait/motion-03.webp",
+            "/preparaciones/postres/portrait/motion-04.webp",
+            "/preparaciones/postres/portrait/motion-05.webp"
+          ]
+        }
       },
       "anchorStep": 32
     }

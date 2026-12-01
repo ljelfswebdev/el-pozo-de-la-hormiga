@@ -101,7 +101,7 @@ export default function ScrollPreparation({ scene }) {
     <figure className="prep-figure">
       <div className="prep-art">
         <picture><source media="(prefers-reduced-motion: reduce)" srcSet={scene.poster} />
-          <img src={scene.frames?.start || scene.poster} alt={scene.alt} width="720" height="450" fetchPriority="high" />
+          <img src={scene.frames?.start || scene.poster} alt={scene.alt} width="720" height="450" loading="lazy" />
         </picture>
         {scene.frames && <canvas ref={canvas} width={scene.frames.wide.width} height={scene.frames.wide.height} aria-hidden="true" />}
       </div>

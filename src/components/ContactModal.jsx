@@ -1,7 +1,7 @@
 'use client';
 
 import { useRef } from 'react';
-import { Phone, X } from 'lucide-react';
+import { ArrowUpRight, Phone, X } from 'lucide-react';
 import { WhatsAppIcon } from './Brand';
 import { formatPhone, whatsappUrl } from '../utils/format';
 import restaurant from '../data/restaurant.json';
@@ -22,7 +22,7 @@ export default function ContactModal() {
 
   return (
     <>
-      <a className="order-button" ref={trigger} href={'tel:' + restaurant.phones[0]} aria-haspopup="dialog" onClick={open}>Haz tu pedido</a>
+      <a className="order-button" ref={trigger} href={'tel:' + restaurant.phones[0]} aria-haspopup="dialog" onClick={open}>Haz tu pedido <ArrowUpRight size={15} aria-hidden="true" /></a>
       <dialog
         className="order-dialog" ref={dialog} aria-labelledby="order-title"
         onClick={(event) => { if (event.target === event.currentTarget) close(); }}

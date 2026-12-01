@@ -1,0 +1,174 @@
+:root {
+  --parchment:#f5efdf;
+  --espresso:#30261e;
+  --tomato:#a43429;
+  --hero-gutter:max(var(--gutter),calc((100% - 84rem)/2));
+}
+.pizza-story {
+  --screen:calc(100svh - var(--header-height));
+  --pizza-size:clamp(17rem,min(46vw,60svh),38rem);
+  position:relative; background:var(--parchment); color:var(--espresso);
+  scroll-margin-top:var(--header-height);
+}
+.pizza-story[data-mode=scroll] { height:calc(var(--screen) + 284svh); }
+.pizza-stage {
+  height:var(--screen); min-height:25rem; position:sticky; top:var(--header-height);
+  isolation:isolate; overflow:clip;
+  background:radial-gradient(ellipse at 72% 42%,#f6efdf 4%,transparent 49%),
+             radial-gradient(ellipse at 88% 87%,#e9dbc3 0%,transparent 48%),var(--parchment);
+}
+.pizza-stage::after {
+  content:""; position:absolute; inset:0; z-index:3; pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='128'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23000' opacity='.23' filter='url(%23g)' d='M0 0h128v128H0z'/%3E%3C/svg%3E");
+  opacity:.13;
+}
+.pizza-artwork,.pizza-camera,.pizza-set,.ingredient-notes { position:absolute; inset:0; pointer-events:none; }
+.pizza-artwork { z-index:0; overflow:hidden; }
+.pizza-set { transform:translate3d(0,101%,0); }
+.set-tomato { background:radial-gradient(ellipse at 50% 39%,#ba4935 0%,#a33429 53%,#8b2a22 96%); }
+.set-oven { background:#171310; overflow:hidden; }
+.set-oven img { position:absolute; width:100%; height:100%; object-fit:cover; object-position:50% 58%; }
+.set-oven::after {
+  content:""; position:absolute; inset:0; background:linear-gradient(180deg,#130e0ce8 0%,#130e0c69 23%,transparent 45%,transparent 66%,#100c0ae6 100%),
+    linear-gradient(90deg,#160e0d27,transparent 36%,#160e0d11);
+}
+.set-serve { background:radial-gradient(ellipse at 70% 52%,#fcf6e7,transparent 65%),#eee4d1; }
+.pizza-camera { transform:translate3d(73%,48%,0); }
+.pizza-rig { position:absolute; top:0; left:0; width:var(--pizza-size); aspect-ratio:1; transform:translate(-50%,-50%); }
+.dough-boule { position:absolute; left:13%; top:9%; width:74%; transform-origin:50% 94%; }
+.dough-boule img,.served-pizza img { display:block; width:100%; height:auto; }
+.dough-shadow,.served-shadow { position:absolute; pointer-events:none; border-radius:50%; }
+.dough-shadow { width:65%; height:12%; top:82%; left:20%; opacity:.43;
+  background:radial-gradient(ellipse at 45% 50%,#58412b 0%,#86725888 42%,transparent 73%); filter:blur(6px); }
+.assembly-plane { position:absolute; inset:0; opacity:0; visibility:hidden; transform-origin:50% 51%; }
+.assembly-plane > img,.sauce-spiral,.flying-toppings { position:absolute; inset:0; width:100%; height:100%; display:block; }
+.assembly-plane > img { object-fit:contain; }
+.top-tomato,.falling-piece { opacity:0; visibility:hidden; }
+.falling-piece { position:absolute; width:25%; height:33.333333%; overflow:hidden; }
+.flying-toppings .falling-piece img { display:block; position:absolute; width:400%; height:300%; max-width:none; }
+.served-shadow { width:103%; left:-1.5%; top:76%; height:11%; opacity:0; visibility:hidden;
+  background:radial-gradient(ellipse,#27130c 0%,#311a0ea0 38%,transparent 72%); filter:blur(8px); }
+.served-pizza { position:absolute; width:118%; left:-9%; top:16.8%; opacity:0; visibility:hidden; transform-origin:50% 62%; }
+.served-pizza img { transition:filter .18s ease-out; }
+[data-chapter="2"] .served-pizza img { filter:brightness(.81) sepia(.21) saturate(1.14); }
+.story-panel { position:absolute; z-index:2; }
+.chapter-intro,.chapter-serve { left:var(--hero-gutter); width:min(46%,40rem); top:46%; transform:translateY(-50%); }
+.chapter-ingredients,.chapter-oven { width:100%; left:0; top:clamp(1.5rem,4.8svh,4.5rem); padding-inline:var(--gutter); text-align:center; }
+.chapter-oven { color:#fff4dc; }
+.chapter-ingredients { color:#fff0d7; }
+.chapter-ingredients,.chapter-oven,.chapter-serve { opacity:0; visibility:hidden; }
+.chapter-oven .story-eyebrow { justify-content:center; color:#ffe3b5; margin-bottom:.5rem; }
+.story-title,.story-secondary {
+  font:550 clamp(4.6rem,min(8.05vw,14.2svh),8.35rem)/.98 "Playfair Display",Georgia,serif;
+  letter-spacing:-.074em; text-wrap:balance;
+}
+.story-title em,.story-secondary em { font-family:"Playfair Display",Georgia,serif; font-weight:500; }
+.story-title em { color:#9b3025; }
+.story-secondary { font-size:clamp(3.1rem,min(5.7vw,9svh),5.8rem); line-height:1.06; }
+.story-eyebrow {
+  display:flex; align-items:center; gap:.7rem; margin:0 0 clamp(.9rem,2.4svh,1.8rem);
+  color:#8b3228; font-size:.72rem; line-height:1.4; font-weight:730; letter-spacing:.16em; text-transform:uppercase;
+}
+.story-eyebrow i { width:2rem; height:1px; background:currentColor; }
+.story-description { margin:clamp(1.05rem,2.5svh,1.75rem) 0 0; max-width:29ch;
+  color:#5f5043; font-size:clamp(1rem,1.28vw,1.21rem); line-height:1.55; text-wrap:pretty; }
+.story-button {
+  display:inline-flex; align-items:center; justify-content:space-between; gap:1.55rem; min-height:47px;
+  margin-top:clamp(1.2rem,3.1svh,2.1rem); padding:.72rem 1.28rem; border-radius:4rem;
+  background:#9d3027; color:#fff4df; font-size:.94rem; font-weight:650; transition:background-color .2s;
+}
+.story-button:hover,.site-header .order-button:hover { background-color:#7c241e; }
+.story-button svg { transition:transform .2s ease; }
+.story-button:hover svg { transform:translate(2px,-2px); }
+.ingredient-notes { z-index:2; color:#fff0d8; }
+.ingredient-notes span {
+  position:absolute; display:inline-flex; align-items:center; gap:.65rem; opacity:0; visibility:hidden;
+  font:italic 500 clamp(1.05rem,1.55vw,1.45rem)/1.2 "Playfair Display",Georgia,serif;
+}
+.ingredient-notes span::after,.ingredient-notes .note-mozzarella::before {
+  content:""; width:clamp(2.5rem,7vw,6rem); height:1px; background:currentColor; opacity:.62;
+}
+.note-tomato { right:calc(50% + var(--pizza-size)*.43); top:42%; }
+.note-mozzarella { left:calc(50% + var(--pizza-size)*.42); top:44%; }
+.note-basil { right:calc(50% + var(--pizza-size)*.4); top:66%; }
+.ingredient-notes .note-mozzarella::after { display:none; }
+.story-controls {
+  position:absolute; z-index:4; bottom:0; left:var(--hero-gutter); right:var(--hero-gutter); color:#584639;
+  display:none; align-items:center; justify-content:space-between; gap:1rem; min-height:66px;
+  transition:color .16s;
+}
+[data-mode] .story-controls { display:flex; }
+[data-chapter="1"] .story-controls,[data-chapter="2"] .story-controls { color:#fff1d9; }
+.journey-track { position:absolute; top:0; left:0; right:0; height:1px; background:currentColor; }
+.journey-track::after { content:""; position:absolute; inset:0; background:var(--parchment); opacity:.72; }
+[data-chapter="1"] .journey-track::after { background:#953327; }
+[data-chapter="2"] .journey-track::after { background:#231a16; }
+.journey-fill { display:block; position:relative; z-index:1; height:2px; width:100%; background:currentColor; transform:scaleX(0); transform-origin:left; }
+.journey-next,.chapter-button { color:inherit; min-height:44px; }
+.journey-next { display:inline-flex; align-items:center; gap:.62rem; font-size:.82rem; font-weight:640; }
+.journey-arrow { width:1.9rem; height:1.9rem; display:grid; place-items:center; border:1px solid currentColor; border-radius:50%; }
+.chapter-selector { display:flex; gap:clamp(.2rem,1.1vw,1.2rem); align-items:center; }
+.journey-counter { margin-right:1rem; font-size:.74rem; font-variant-numeric:tabular-nums; letter-spacing:.08em; }
+.chapter-button { position:relative; padding:.5rem .35rem; font-size:.82rem; font-weight:510; }
+.chapter-button[aria-current] { font-weight:740; }
+.chapter-button[aria-current] span { text-decoration:underline; text-decoration-thickness:1.5px; text-underline-offset:.32rem; }
+.story-controls :focus-visible { outline-color:currentColor; }
+@media (prefers-reduced-motion:no-preference) {
+  .chapter-intro .story-title { animation:pizza-title-in .72s cubic-bezier(.19,1,.22,1) both; }
+  .dough-boule img { animation:pizza-art-in .85s cubic-bezier(.19,1,.22,1) both; }
+}
+@keyframes pizza-title-in { from { transform:translateY(.095em); opacity:.4; } }
+@keyframes pizza-art-in { from { transform:translateY(-.5rem) rotate(-4deg); opacity:.35; } }
+@media (max-width:980px) and (min-width:761px) {
+  .story-title { font-size:clamp(4.4rem,8.65vw,6rem); }
+  .chapter-intro,.chapter-serve { width:47%; }
+  .ingredient-notes span::after,.ingredient-notes .note-mozzarella::before { width:3.3rem; }
+}
+@media (max-width:760px) and (orientation:portrait) {
+  .pizza-story { --pizza-size:min(83vw,43svh,27rem); }
+  .pizza-story[data-mode=scroll] { height:calc(var(--screen) + 224svh); }
+  .pizza-stage { min-height:28rem; }
+  .pizza-camera { transform:translate3d(54%,64%,0); }
+  .chapter-intro,.chapter-serve { left:var(--gutter); top:clamp(1.25rem,4.1svh,2.9rem); width:calc(100% - 2*var(--gutter)); transform:none; }
+  .story-eyebrow { margin-bottom:clamp(.55rem,1.6svh,.95rem); font-size:.64rem; gap:.5rem; }
+  .story-eyebrow i { width:1.4rem; }
+  .story-title { font-size:clamp(3.5rem,min(13.6vw,8.9svh),6rem); line-height:.99; letter-spacing:-.065em; }
+  .story-description { font-size:clamp(.91rem,3.6vw,1.05rem); line-height:1.42; margin-top:.73rem; max-width:31ch; }
+  .story-button { min-height:44px; font-size:.85rem; margin-top:.82rem; padding:.55rem 1.02rem; gap:1.1rem; }
+  .chapter-ingredients,.chapter-oven { top:clamp(1.65rem,6svh,4.25rem); }
+  .story-secondary { font-size:clamp(2.85rem,10vw,4.8rem); }
+  .dough-boule { width:76%; left:12%; }
+  .set-oven img { object-position:34% 50%; }
+  .ingredient-notes span { font-size:.93rem; gap:.25rem; }
+  .ingredient-notes span::after,.ingredient-notes .note-mozzarella::before { width:1.5rem; }
+  .note-tomato { left:var(--gutter); right:auto; top:calc(54% - var(--pizza-size)*.52 - 1.4rem); }
+  .note-mozzarella { left:auto; right:var(--gutter); top:calc(54% - var(--pizza-size)*.52 - 1.4rem); }
+  .note-basil { left:var(--gutter); right:auto; top:calc(54% + var(--pizza-size)*.49 + .32rem); }
+  .story-controls { min-height:54px; gap:.4rem; }
+  .journey-next { gap:0; }
+  .journey-next-label { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
+  .journey-arrow { width:1.8rem; height:1.8rem; }
+  .chapter-selector { gap:.22rem; }
+  .chapter-button { min-width:44px; padding:.4rem .35rem; font-size:.72rem; }
+  .journey-counter { margin-right:.38rem; font-size:.66rem; }
+}
+@media (max-width:365px) and (orientation:portrait) {
+  .journey-counter { display:none; }
+  .chapter-intro,.chapter-serve { top:1.05rem; }
+  .story-title { font-size:clamp(2.9rem,13.2vw,3.2rem); }
+  .story-description { max-width:30ch; font-size:.88rem; }
+}
+@media (max-height:690px) and (max-width:760px) and (orientation:portrait) {
+  .dough-boule { width:66%; left:17%; top:17%; }
+}
+@media (max-height:590px) and (orientation:landscape) {
+  .pizza-story { --pizza-size:min(43vw,56svh); }
+  .pizza-stage { min-height:19rem; }
+  .story-title { font-size:clamp(2.95rem,10.5svh,4.2rem); }
+  .story-eyebrow { margin-bottom:.5rem; font-size:.64rem; }
+  .story-description { margin-top:.6rem; font-size:.89rem; max-width:34ch; }
+  .story-button { margin-top:.55rem; min-height:40px; padding:.4rem 1rem; }
+  .story-controls { min-height:45px; }
+  .chapter-ingredients,.chapter-oven { top:.55rem; }
+  .story-secondary { font-size:clamp(2.3rem,8.5svh,3.4rem); }
+}

@@ -13,6 +13,10 @@ COLUMNS, ROWS = 2, 4
 GUIDE_COLUMNS, GUIDE_STEP, ANCHOR_STEP = 4, 8, 32
 # Portrait devices only see the middle of the wide photograph behind the menu.
 PROFILES = {"wide": (720, 450), "portrait": (352, 440)}
+MOTION_COLUMNS, MOTION_ROWS = 6, 4
+OVERVIEW_STEP = 2
+MOTION_SIZES = {"wide": (256, 160), "portrait": (160, 200)}
+OVERVIEW_SIZES = {"wide": (112, 70), "portrait": (80, 100)}
 
 
 def extract(source, filters, output, single=False):
@@ -36,6 +40,32 @@ def make_guide(source, fit, last, step, destination, quality, scratch):
     scratch.unlink()
 
 
+def crop(width, height):
+    return (f"scale={width}:{height}:force_original_aspect_ratio=increase:flags=lanczos,"
+            f"crop={width}:{height}")
+
+
+def make_motion(source, target, url, name, count, tmp):
+    # One small overview covers jumps anywhere. Each motion sheet then supplies
+    # 24 consecutive original frames before the full-size photographs are needed.
+    width, height = MOTION_SIZES[name]
+    ow, oh = OVERVIEW_SIZES[name]
+    make_guide(source, crop(ow, oh), count - 1, OVERVIEW_STEP, target / "overview.webp",
+               38, tmp / "overview.png")
+    extract(source, f"{crop(width, height)},tile={MOTION_COLUMNS}x{MOTION_ROWS}",
+            tmp / "motion-%02d.png")
+    sheets = []
+    for image in sorted(tmp.glob("motion-*.png")):
+        filename = image.with_suffix(".webp").name
+        encode(image, target / filename, 43)
+        sheets.append(url + filename)
+        image.unlink()
+    assert len(sheets) == math.ceil(count / (MOTION_COLUMNS * MOTION_ROWS)), source
+    return {"width": width, "height": height, "columns": MOTION_COLUMNS, "rows": MOTION_ROWS,
+            "overview": {"url": url + "overview.webp", "width": ow, "height": oh,
+                         "step": OVERVIEW_STEP, "columns": GUIDE_COLUMNS}, "sheets": sheets}
+
+
 def prepare(category):
     source = ROOT / "public/cocina" / (category + ".mp4")
     destination = ROOT / "public/preparaciones" / category
@@ -55,8 +85,7 @@ def prepare(category):
             target = destination / name
             target.mkdir(exist_ok=True)
             # Scale then crop with the same central framing as CSS object-fit: cover.
-            fit = (f"scale={width}:{height}:force_original_aspect_ratio=increase:flags=lanczos,"
-                   f"crop={width}:{height}")
+            fit = crop(width, height)
             extract(source, f"{fit},tile={COLUMNS}x{ROWS}", tmp / f"{name}-%02d.png")
             make_guide(source, fit, last, ANCHOR_STEP, target / "anchors.webp", 60, tmp / "anchors.png")
             make_guide(source, fit, last, GUIDE_STEP, target / "guide.webp", 64, tmp / "guide.png")
@@ -69,7 +98,8 @@ def prepare(category):
                 urls.append(url + name + "/" + filename)
                 image.unlink()
             frames[name] = {"width": width, "height": height, "anchors": url + name + "/anchors.webp",
-                            "guide": url + name + "/guide.webp", "sheets": urls}
+                            "guide": url + name + "/guide.webp", "sheets": urls,
+                            "motion": make_motion(source, target, url + name + "/", name, count, tmp)}
     print(category, count, "native frames in each size", flush=True)
     return frames
 

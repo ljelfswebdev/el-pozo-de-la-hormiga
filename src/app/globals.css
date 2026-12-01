@@ -1,7 +1,6 @@
 @import "tailwindcss";
 @import "./typography.css";
 @import "./buttons.css";
-@import "./opening.css";
 
 :root {
   --red: #b92335;

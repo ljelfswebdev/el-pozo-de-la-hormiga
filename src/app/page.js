@@ -1,6 +1,6 @@
 import restaurant from '../data/restaurant.json';
 import categories from '../data/menu.json';
-import MenuOpening from '../components/MenuOpening';
+import PizzaStory from '../components/PizzaStory';
 import Header from '../components/Header';
 import Menu from '../components/Menu';
 import MenuCategory from '../components/MenuCategory';
@@ -22,9 +22,9 @@ export default function Home() {
   return (
     <>
       <a className="skip-link" href="#carta">Saltar a la carta</a>
-      <MenuOpening categories={categories} />
       <Header />
       <main>
+        <PizzaStory />
         <Menu categories={categories} />
         <noscript>
           <style>{'.category-bar,.prep-phases{display:none}.category-layout,.category-layout.has-preparation,.category-layout[data-short] .price-copy{min-height:0}'}</style>
