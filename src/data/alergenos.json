@@ -1,0 +1,58 @@
+[
+  {
+    "id": "pescado",
+    "name": "Pescado"
+  },
+  {
+    "id": "crustaceos",
+    "name": "Crustáceos"
+  },
+  {
+    "id": "moluscos",
+    "name": "Moluscos"
+  },
+  {
+    "id": "lacteos",
+    "name": "Lácteos"
+  },
+  {
+    "id": "soja",
+    "name": "Soja"
+  },
+  {
+    "id": "mostaza",
+    "name": "Mostaza"
+  },
+  {
+    "id": "sesamo",
+    "name": "Granos de sésamo"
+  },
+  {
+    "id": "gluten",
+    "name": "Contiene gluten"
+  },
+  {
+    "id": "altramuces",
+    "name": "Altramuces"
+  },
+  {
+    "id": "frutos",
+    "name": "Frutos de cáscara"
+  },
+  {
+    "id": "cacahuetes",
+    "name": "Cacahuetes"
+  },
+  {
+    "id": "huevos",
+    "name": "Huevos"
+  },
+  {
+    "id": "apio",
+    "name": "Apio"
+  },
+  {
+    "id": "sulfitos",
+    "name": "Dióxido de azufre y sulfitos"
+  }
+]

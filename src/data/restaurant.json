@@ -1,0 +1,15 @@
+{
+  "name": "El Pozo de la Hormiga",
+  "locale": "es-ES",
+  "currency": "EUR",
+  "phones": ["+34616175559", "+34604405213"],
+  "whatsapp": "+34616175559",
+  "openingHours": [
+    { "opens": "13:00", "closes": "16:00" },
+    { "opens": "20:00", "closes": "23:00" }
+  ],
+  "socials": {
+    "instagram": "https://www.instagram.com/pozodelahormiga/",
+    "facebookName": "El Pozo de la Hormiga"
+  }
+}

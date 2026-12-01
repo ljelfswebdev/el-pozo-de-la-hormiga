@@ -1,0 +1,625 @@
+[
+  {
+    "id": "entrantes",
+    "name": "Entrantes",
+    "items": [
+      {
+        "id": "jamon-serrano",
+        "name": "Jamón serrano",
+        "price": 7
+      },
+      {
+        "id": "queso-manchego",
+        "name": "Queso manchego",
+        "price": 7
+      },
+      {
+        "id": "ensalada-mixta",
+        "name": "Ensalada mixta",
+        "price": 8
+      },
+      {
+        "id": "ensalada-cesar",
+        "name": "Ensalada César",
+        "price": 8
+      },
+      {
+        "id": "croquetas-jamon",
+        "name": "Croquetas jamón",
+        "price": 6
+      },
+      {
+        "id": "salchipapas",
+        "name": "Salchipapas",
+        "price": 6
+      },
+      {
+        "id": "patatas-bravas",
+        "name": "Patatas bravas",
+        "price": 6.5
+      },
+      {
+        "id": "boquerones-fritos",
+        "name": "Boquerones fritos",
+        "price": 8
+      },
+      {
+        "id": "alitas-de-pollo",
+        "name": "Alitas de pollo",
+        "price": 8
+      },
+      {
+        "id": "tiras-de-pollo",
+        "name": "Tiras de pollo",
+        "price": 8
+      },
+      {
+        "id": "pulpo-a-la-gallega",
+        "name": "Pulpo a la gallega",
+        "price": 15
+      },
+      {
+        "id": "marinera",
+        "name": "Marinera",
+        "price": 2
+      },
+      {
+        "id": "nuggets",
+        "name": "Nuggets",
+        "price": 6
+      },
+      {
+        "id": "magra-con-tomate",
+        "name": "Magra con tomate",
+        "price": 6
+      },
+      {
+        "id": "calamares-a-la-romana",
+        "name": "Calamares a la romana",
+        "price": 13
+      },
+      {
+        "id": "ensaladilla-rusa",
+        "name": "Ensaladilla rusa",
+        "price": 4
+      },
+      {
+        "id": "nachos",
+        "name": "Nachos",
+        "price": 8
+      },
+      {
+        "id": "queso-provolone",
+        "name": "Queso provolone",
+        "price": 7
+      },
+      {
+        "id": "bolitas-de-queso",
+        "name": "Bolitas de queso",
+        "price": 6
+      },
+      {
+        "id": "gambas-al-ajillo",
+        "name": "Gambas al ajillo",
+        "price": 14
+      },
+      {
+        "id": "bacalao-con-pisto-de-tomate",
+        "name": "Bacalao con pisto de tomate",
+        "price": 12
+      }
+    ]
+  },
+  {
+    "id": "bocadillos-montaditos",
+    "name": "Bocadillos y montaditos",
+    "priceColumns": [
+      {
+        "id": "bocadillo",
+        "name": "Bocadillo"
+      },
+      {
+        "id": "montadito",
+        "name": "Montadito"
+      }
+    ],
+    "items": [
+      {
+        "id": "catalan",
+        "name": "Catalán",
+        "description": "Tomate y jamón.",
+        "prices": {
+          "bocadillo": 4.5,
+          "montadito": 2.5
+        }
+      },
+      {
+        "id": "reglamento",
+        "name": "Reglamento",
+        "description": "Lomo y mantequilla.",
+        "prices": {
+          "bocadillo": 4.5,
+          "montadito": 2.5
+        }
+      },
+      {
+        "id": "fronterizo",
+        "name": "Fronterizo",
+        "description": "Lomo y choriza.",
+        "prices": {
+          "bocadillo": 4.5,
+          "montadito": 2.5
+        }
+      },
+      {
+        "id": "mallorquin",
+        "name": "Mallorquín",
+        "description": "Sobrasada y queso.",
+        "prices": {
+          "bocadillo": 4.5,
+          "montadito": 2.5
+        }
+      },
+      {
+        "id": "malasombra",
+        "name": "Malasombra",
+        "description": "Jamón, tomate y huevo.",
+        "prices": {
+          "bocadillo": 5,
+          "montadito": 3
+        }
+      },
+      {
+        "id": "chivito",
+        "name": "Chivito",
+        "description": "Lomo, chorizo, tomate y queso.",
+        "prices": {
+          "bocadillo": 5,
+          "montadito": 3
+        }
+      },
+      {
+        "id": "tortilla",
+        "name": "Tortilla",
+        "description": "Con mayonesa.",
+        "prices": {
+          "bocadillo": 4.5,
+          "montadito": 2.5
+        }
+      },
+      {
+        "id": "marinero",
+        "name": "Marinero",
+        "description": "Atún y tomate.",
+        "prices": {
+          "bocadillo": 4.5,
+          "montadito": 2.5
+        }
+      },
+      {
+        "id": "mixto",
+        "name": "Mixto",
+        "description": "Jamón York y queso.",
+        "prices": {
+          "bocadillo": 4.5,
+          "montadito": 2.5
+        }
+      },
+      {
+        "id": "calamares",
+        "name": "Calamares",
+        "description": "Con mayonesa.",
+        "prices": {
+          "bocadillo": 5,
+          "montadito": 3
+        }
+      },
+      {
+        "id": "campero",
+        "name": "Campero",
+        "description": "Lomo y jamón.",
+        "prices": {
+          "bocadillo": 4.5,
+          "montadito": 2.5
+        }
+      },
+      {
+        "id": "frances",
+        "name": "Francés",
+        "description": "Salmón, queso fresco y tomate.",
+        "prices": {
+          "bocadillo": 5,
+          "montadito": 4
+        }
+      },
+      {
+        "id": "madrileno",
+        "name": "Madrileño",
+        "description": "Jamón, queso y tomate.",
+        "prices": {
+          "bocadillo": 4.5,
+          "montadito": 2.5
+        }
+      },
+      {
+        "id": "segoviano",
+        "name": "Segoviano",
+        "description": "Lomo y bacon.",
+        "prices": {
+          "bocadillo": 4.5,
+          "montadito": 2.5
+        }
+      },
+      {
+        "id": "vegetal",
+        "name": "Vegetal",
+        "description": "Lechuga, tomate, espárragos, atún y maíz.",
+        "prices": {
+          "bocadillo": 5,
+          "montadito": 3
+        }
+      },
+      {
+        "id": "rancho",
+        "name": "Rancho",
+        "description": "Pollo, bacon y barbacoa.",
+        "prices": {
+          "bocadillo": 5,
+          "montadito": 3
+        }
+      },
+      {
+        "id": "tuki",
+        "name": "Tuki",
+        "description": "Aguacate, tomate y queso fresco.",
+        "prices": {
+          "bocadillo": 5,
+          "montadito": 3
+        }
+      },
+      {
+        "id": "salazon",
+        "name": "Salazón",
+        "description": "Anchoas, queso y tomate.",
+        "prices": {
+          "bocadillo": 5,
+          "montadito": 3
+        }
+      },
+      {
+        "id": "pechuga",
+        "name": "Pechuga",
+        "description": "Tomate, lechuga y pimientos de piquillo.",
+        "prices": {
+          "bocadillo": 6,
+          "montadito": null
+        }
+      },
+      {
+        "id": "lomo-normal-estilo-argentino",
+        "name": "Lomo Normal (estilo argentino)",
+        "description": "Lomo, lechuga, tomate y cebolla opcional.",
+        "prices": {
+          "bocadillo": 8,
+          "montadito": null
+        }
+      },
+      {
+        "id": "lomo-especial-estilo-argentino",
+        "name": "Lomo Especial (estilo argentino)",
+        "description": "Lomo, lechuga, tomate, huevo, jamón York y queso.",
+        "prices": {
+          "bocadillo": 9,
+          "montadito": null
+        }
+      }
+    ]
+  },
+  {
+    "id": "sandwiches",
+    "name": "Sándwiches",
+    "items": [
+      {
+        "id": "mixto",
+        "name": "Mixto",
+        "description": "Jamón York y queso.",
+        "price": 3
+      },
+      {
+        "id": "vegetal",
+        "name": "Vegetal",
+        "description": "Tomate, lechuga, atún, espárragos y zanahoria.",
+        "price": 5
+      },
+      {
+        "id": "hormiga",
+        "name": "Hormiga",
+        "description": "Jamón York, queso, tomate, lechuga, huevo y mayonesa.",
+        "price": 5
+      }
+    ]
+  },
+  {
+    "id": "hamburguesas",
+    "name": "Hamburguesas",
+    "items": [
+      {
+        "id": "pozo",
+        "name": "Pozo",
+        "description": "Lechuga, tomate, cebolla crujiente, bacon, huevo, mayonesa y queso.",
+        "price": 6
+      },
+      {
+        "id": "crispy",
+        "name": "Crispy",
+        "description": "Lechuga, mayonesa y queso.",
+        "price": 7
+      },
+      {
+        "id": "angus-completa",
+        "name": "Angus Completa",
+        "description": "Lechuga, tomate, cebolla, crujiente, bacon, huevo, mayonesa y queso.",
+        "price": 10
+      }
+    ]
+  },
+  {
+    "id": "gratinados",
+    "name": "Gratinados",
+    "items": [
+      {
+        "id": "pollo",
+        "name": "Pollo",
+        "price": 7
+      },
+      {
+        "id": "bacon",
+        "name": "Bacon",
+        "price": 7
+      },
+      {
+        "id": "jamon-york",
+        "name": "Jamón York",
+        "price": 7
+      },
+      {
+        "id": "salchichas",
+        "name": "Salchichas",
+        "price": 7
+      }
+    ]
+  },
+  {
+    "id": "pizzas",
+    "name": "Pizzas",
+    "items": [
+      {
+        "id": "jamon-york",
+        "name": "Jamón York",
+        "price": 7
+      },
+      {
+        "id": "pepperoni",
+        "name": "Pepperoni",
+        "price": 7
+      },
+      {
+        "id": "4-quesos",
+        "name": "4 quesos",
+        "price": 7
+      },
+      {
+        "id": "atun",
+        "name": "Atún",
+        "price": 7
+      },
+      {
+        "id": "carbonara",
+        "name": "Carbonara",
+        "description": "Nata, queso, pollo, cebolla y champiñón.",
+        "price": 7
+      },
+      {
+        "id": "verduras",
+        "name": "Verduras",
+        "description": "Pimientos rojos y verdes, calabacín, espárragos y champiñón.",
+        "price": 8
+      },
+      {
+        "id": "salamandra",
+        "name": "Salamandra",
+        "description": "Jamón York, tápenas, huevos y espárragos.",
+        "price": 7
+      },
+      {
+        "id": "hawaiana",
+        "name": "Hawaiana",
+        "description": "Jamón York y piña.",
+        "price": 7
+      },
+      {
+        "id": "barbacoa",
+        "name": "Barbacoa",
+        "description": "Pollo, cebolla y bacon.",
+        "price": 7
+      },
+      {
+        "id": "clasica",
+        "name": "Clásica",
+        "description": "Jamón York, champiñones y olivas.",
+        "price": 8
+      },
+      {
+        "id": "cleopatra",
+        "name": "Cleopatra",
+        "description": "Nata, salmón, tápenas y olivas.",
+        "price": 9
+      },
+      {
+        "id": "marinera",
+        "name": "Marinera",
+        "description": "Salmón, gambas, anchoas y mejillones.",
+        "price": 8
+      },
+      {
+        "id": "calzones",
+        "name": "Calzones",
+        "description": "Jamón York, olivas y pepperoni.",
+        "price": 7
+      },
+      {
+        "id": "diavola",
+        "name": "Diavola",
+        "description": "Pepperoni, olivas, tabasco y cebolla.",
+        "price": 8
+      },
+      {
+        "id": "la-hormiga-roja",
+        "name": "La Hormiga Roja",
+        "description": "Calabacín, champiñón, pimientos de 3 colores, espárragos, pepperoni y atún.",
+        "price": 10
+      },
+      {
+        "id": "la-hormiga-negra",
+        "name": "La Hormiga Negra",
+        "description": "Chorizo, bacon, jamón York, olivas negras y huevos.",
+        "price": 10
+      }
+    ]
+  },
+  {
+    "id": "platos",
+    "name": "Platos",
+    "items": [
+      {
+        "id": "carrillada-de-cerdo-estofado",
+        "name": "Carrillada de cerdo estofado",
+        "price": 12
+      },
+      {
+        "id": "chuleton",
+        "name": "Chuletón",
+        "price": 25
+      },
+      {
+        "id": "manitas-de-cerdo",
+        "name": "Manitas de cerdo",
+        "price": 9
+      },
+      {
+        "id": "callos",
+        "name": "Callos",
+        "price": 6
+      },
+      {
+        "id": "perrito-caliente",
+        "name": "Perrito caliente",
+        "price": 5
+      },
+      {
+        "id": "fritura-de-pescado-2-p",
+        "name": "Fritura de pescado (2-P)",
+        "price": 15
+      },
+      {
+        "id": "solomillo-pimienta",
+        "name": "Solomillo pimienta",
+        "price": 9
+      },
+      {
+        "id": "chuletas-de-cabrito-lechal",
+        "name": "Chuletas de cabrito lechal",
+        "price": 14
+      },
+      {
+        "id": "michirones",
+        "name": "Michirones",
+        "price": 8
+      },
+      {
+        "id": "lenguado-a-la-plancha",
+        "name": "Lenguado a la plancha",
+        "price": 15
+      },
+      {
+        "id": "sepia-en-salsa-verde",
+        "name": "Sepia en salsa verde",
+        "price": 10
+      },
+      {
+        "id": "merluza",
+        "name": "Merluza",
+        "description": "Con pisto de verduras y tomate.",
+        "price": 14
+      }
+    ]
+  },
+  {
+    "id": "platos-por-encargo",
+    "name": "Platos por encargo",
+    "items": [
+      {
+        "id": "paella-de-pollo-magra-y-costillajes",
+        "name": "Paella de pollo, magra y costillajes",
+        "price": 10
+      },
+      {
+        "id": "paella-de-verduras",
+        "name": "Paella de verduras",
+        "price": 10
+      },
+      {
+        "id": "paella-de-mariscos",
+        "name": "Paella de mariscos",
+        "price": 12
+      },
+      {
+        "id": "caldero",
+        "name": "Caldero",
+        "price": 12
+      }
+    ]
+  },
+  {
+    "id": "postres",
+    "name": "Postres",
+    "items": [
+      {
+        "id": "creps-y-gofres",
+        "name": "Creps y gofres",
+        "description": "Chocolate, Nutella, fresa o caramelo.",
+        "price": 4
+      },
+      {
+        "id": "3-chocolate",
+        "name": "3 chocolate",
+        "price": 4
+      },
+      {
+        "id": "tarta-de-whisky",
+        "name": "Tarta de whisky",
+        "price": 4
+      },
+      {
+        "id": "contesa",
+        "name": "Contesa",
+        "price": 4
+      },
+      {
+        "id": "tarta-de-queso",
+        "name": "Tarta de queso",
+        "price": 4
+      },
+      {
+        "id": "muerte-por-chocolate",
+        "name": "Muerte por chocolate",
+        "price": 4
+      },
+      {
+        "id": "nueces-con-caramelo",
+        "name": "Nueces con caramelo",
+        "price": 4
+      }
+    ]
+  }
+]

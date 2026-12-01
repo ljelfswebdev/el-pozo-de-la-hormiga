@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+generated_images/
+.DS_Store
+.sites-runtime/
+.openai/
+.vercel/
+.env*
+!.env.example
+entrega/
+*.log

@@ -1,0 +1,23 @@
+.icon-button { width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 0; border-radius: 50%; background: transparent; color: inherit; transition: background-color .16s; }
+.header-icon:hover { background: #ffffff16; }
+.order-button { display: inline-flex; min-height: 44px; align-items: center; justify-content: center; padding: .57rem 1.15rem; border-radius: .27rem; background-color: var(--red); color: var(--white); font-size: .91rem; font-weight: 650; line-height: 1.25; white-space: nowrap; transition: background-color .18s, transform .18s; }
+.order-button:hover { background-color: #a41f30; transform: translateY(-1px); }
+.order-button:active { transform: translateY(0); }
+.site-header a:focus-visible, .site-footer a:focus-visible { outline-color: #f3c9ab; }
+.order-dialog { position: fixed; inset: 0; width: min(27rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); margin: auto; padding: 0; border: none; border-radius: .45rem; color: var(--ink); background: var(--paper); box-shadow: 0 25px 90px #18130f55; overscroll-behavior: contain; overflow-y: auto; }
+.order-dialog::backdrop { background: #211b17a8; }
+html:has(.order-dialog[open]) { overflow-y: hidden; }
+.order-dialog[open] { animation: contact-open .22s ease-out both; }
+.order-dialog[open]::backdrop { animation: backdrop-in .16s ease-out both; }
+@keyframes contact-open { from { opacity: 0; transform: translateY(10px) scale(.985); } }
+@keyframes backdrop-in { from { opacity: 0; } }
+.dialog-sheet { padding: clamp(1.5rem, 5.5vw, 2.25rem); border-top: 4px solid var(--red); }
+.dialog-close { position: absolute; right: .45rem; top: .45rem; }
+.dialog-close:hover { background: #eae0d2; }
+.dialog-sheet .eyebrow { margin-bottom: .8rem; padding-right: 1.2rem; }
+.dialog-description { margin-block: .8rem 1.25rem; color: var(--muted); }
+.contact-options { border-top: 1px solid var(--line); }
+.contact-options a { display: flex; align-items: center; gap: .75rem; min-height: 3.2rem; padding: .5rem .25rem; border-bottom: 1px solid var(--line); font-weight: 570; }
+.contact-options a:hover { color: var(--red); }
+.contact-options a svg { color: var(--red); }
+@media (max-width: 38.75rem) { .order-button { padding-inline: .78rem; font-size: .85rem; } }

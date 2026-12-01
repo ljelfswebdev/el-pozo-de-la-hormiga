@@ -1,0 +1,621 @@
+{
+  "entrantes": {
+    "title": "Jamón",
+    "accent": "al corte.",
+    "caption": "Un cuchillo largo, una loncha fina y el primer bocado de la mesa.",
+    "steps": [
+      "La pieza",
+      "El corte",
+      "Al plato"
+    ],
+    "alt": "Una loncha de jamón serrano se separa de la pieza y cae en el plato.",
+    "poster": "/cocina/entrantes.webp",
+    "frames": {
+      "count": 132,
+      "columns": 2,
+      "rows": 4,
+      "guideColumns": 4,
+      "guideStep": 8,
+      "start": "/preparaciones/entrantes/start.webp",
+      "wide": {
+        "width": 720,
+        "height": 450,
+        "guide": "/preparaciones/entrantes/wide/guide.webp",
+        "sheets": [
+          "/preparaciones/entrantes/wide/sheet-00.webp",
+          "/preparaciones/entrantes/wide/sheet-01.webp",
+          "/preparaciones/entrantes/wide/sheet-02.webp",
+          "/preparaciones/entrantes/wide/sheet-03.webp",
+          "/preparaciones/entrantes/wide/sheet-04.webp",
+          "/preparaciones/entrantes/wide/sheet-05.webp",
+          "/preparaciones/entrantes/wide/sheet-06.webp",
+          "/preparaciones/entrantes/wide/sheet-07.webp",
+          "/preparaciones/entrantes/wide/sheet-08.webp",
+          "/preparaciones/entrantes/wide/sheet-09.webp",
+          "/preparaciones/entrantes/wide/sheet-10.webp",
+          "/preparaciones/entrantes/wide/sheet-11.webp",
+          "/preparaciones/entrantes/wide/sheet-12.webp",
+          "/preparaciones/entrantes/wide/sheet-13.webp",
+          "/preparaciones/entrantes/wide/sheet-14.webp",
+          "/preparaciones/entrantes/wide/sheet-15.webp",
+          "/preparaciones/entrantes/wide/sheet-16.webp"
+        ],
+        "anchors": "/preparaciones/entrantes/wide/anchors.webp"
+      },
+      "portrait": {
+        "width": 352,
+        "height": 440,
+        "guide": "/preparaciones/entrantes/portrait/guide.webp",
+        "sheets": [
+          "/preparaciones/entrantes/portrait/sheet-00.webp",
+          "/preparaciones/entrantes/portrait/sheet-01.webp",
+          "/preparaciones/entrantes/portrait/sheet-02.webp",
+          "/preparaciones/entrantes/portrait/sheet-03.webp",
+          "/preparaciones/entrantes/portrait/sheet-04.webp",
+          "/preparaciones/entrantes/portrait/sheet-05.webp",
+          "/preparaciones/entrantes/portrait/sheet-06.webp",
+          "/preparaciones/entrantes/portrait/sheet-07.webp",
+          "/preparaciones/entrantes/portrait/sheet-08.webp",
+          "/preparaciones/entrantes/portrait/sheet-09.webp",
+          "/preparaciones/entrantes/portrait/sheet-10.webp",
+          "/preparaciones/entrantes/portrait/sheet-11.webp",
+          "/preparaciones/entrantes/portrait/sheet-12.webp",
+          "/preparaciones/entrantes/portrait/sheet-13.webp",
+          "/preparaciones/entrantes/portrait/sheet-14.webp",
+          "/preparaciones/entrantes/portrait/sheet-15.webp",
+          "/preparaciones/entrantes/portrait/sheet-16.webp"
+        ],
+        "anchors": "/preparaciones/entrantes/portrait/anchors.webp"
+      },
+      "anchorStep": 32
+    }
+  },
+  "bocadillos-montaditos": {
+    "title": "Bocadillo",
+    "accent": "catalán.",
+    "caption": "Tomate y pliegues de jamón, capa a capa, entre dos mitades de pan crujiente.",
+    "steps": [
+      "El pan",
+      "El relleno",
+      "El cierre"
+    ],
+    "alt": "El tomate y el jamón se colocan sobre una baguette y la tapa de pan baja hasta cerrarla.",
+    "poster": "/cocina/bocadillos-montaditos.webp",
+    "frames": {
+      "count": 126,
+      "columns": 2,
+      "rows": 4,
+      "guideColumns": 4,
+      "guideStep": 8,
+      "start": "/preparaciones/bocadillos-montaditos/start.webp",
+      "wide": {
+        "width": 720,
+        "height": 450,
+        "guide": "/preparaciones/bocadillos-montaditos/wide/guide.webp",
+        "sheets": [
+          "/preparaciones/bocadillos-montaditos/wide/sheet-00.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-01.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-02.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-03.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-04.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-05.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-06.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-07.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-08.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-09.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-10.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-11.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-12.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-13.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-14.webp",
+          "/preparaciones/bocadillos-montaditos/wide/sheet-15.webp"
+        ],
+        "anchors": "/preparaciones/bocadillos-montaditos/wide/anchors.webp"
+      },
+      "portrait": {
+        "width": 352,
+        "height": 440,
+        "guide": "/preparaciones/bocadillos-montaditos/portrait/guide.webp",
+        "sheets": [
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-00.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-01.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-02.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-03.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-04.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-05.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-06.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-07.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-08.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-09.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-10.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-11.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-12.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-13.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-14.webp",
+          "/preparaciones/bocadillos-montaditos/portrait/sheet-15.webp"
+        ],
+        "anchors": "/preparaciones/bocadillos-montaditos/portrait/anchors.webp"
+      },
+      "anchorStep": 32
+    }
+  },
+  "sandwiches": {
+    "title": "Sándwich",
+    "accent": "mixto.",
+    "caption": "Las dos mitades de pan tostado se separan y asoman el jamón York y el queso.",
+    "steps": [
+      "El tostado",
+      "El corte",
+      "Las mitades"
+    ],
+    "alt": "Dos mitades de un sándwich tostado se separan y muestran el queso y el jamón York.",
+    "poster": "/cocina/sandwiches.webp",
+    "frames": {
+      "count": 120,
+      "columns": 2,
+      "rows": 4,
+      "guideColumns": 4,
+      "guideStep": 8,
+      "start": "/preparaciones/sandwiches/start.webp",
+      "wide": {
+        "width": 720,
+        "height": 450,
+        "guide": "/preparaciones/sandwiches/wide/guide.webp",
+        "sheets": [
+          "/preparaciones/sandwiches/wide/sheet-00.webp",
+          "/preparaciones/sandwiches/wide/sheet-01.webp",
+          "/preparaciones/sandwiches/wide/sheet-02.webp",
+          "/preparaciones/sandwiches/wide/sheet-03.webp",
+          "/preparaciones/sandwiches/wide/sheet-04.webp",
+          "/preparaciones/sandwiches/wide/sheet-05.webp",
+          "/preparaciones/sandwiches/wide/sheet-06.webp",
+          "/preparaciones/sandwiches/wide/sheet-07.webp",
+          "/preparaciones/sandwiches/wide/sheet-08.webp",
+          "/preparaciones/sandwiches/wide/sheet-09.webp",
+          "/preparaciones/sandwiches/wide/sheet-10.webp",
+          "/preparaciones/sandwiches/wide/sheet-11.webp",
+          "/preparaciones/sandwiches/wide/sheet-12.webp",
+          "/preparaciones/sandwiches/wide/sheet-13.webp",
+          "/preparaciones/sandwiches/wide/sheet-14.webp"
+        ],
+        "anchors": "/preparaciones/sandwiches/wide/anchors.webp"
+      },
+      "portrait": {
+        "width": 352,
+        "height": 440,
+        "guide": "/preparaciones/sandwiches/portrait/guide.webp",
+        "sheets": [
+          "/preparaciones/sandwiches/portrait/sheet-00.webp",
+          "/preparaciones/sandwiches/portrait/sheet-01.webp",
+          "/preparaciones/sandwiches/portrait/sheet-02.webp",
+          "/preparaciones/sandwiches/portrait/sheet-03.webp",
+          "/preparaciones/sandwiches/portrait/sheet-04.webp",
+          "/preparaciones/sandwiches/portrait/sheet-05.webp",
+          "/preparaciones/sandwiches/portrait/sheet-06.webp",
+          "/preparaciones/sandwiches/portrait/sheet-07.webp",
+          "/preparaciones/sandwiches/portrait/sheet-08.webp",
+          "/preparaciones/sandwiches/portrait/sheet-09.webp",
+          "/preparaciones/sandwiches/portrait/sheet-10.webp",
+          "/preparaciones/sandwiches/portrait/sheet-11.webp",
+          "/preparaciones/sandwiches/portrait/sheet-12.webp",
+          "/preparaciones/sandwiches/portrait/sheet-13.webp",
+          "/preparaciones/sandwiches/portrait/sheet-14.webp"
+        ],
+        "anchors": "/preparaciones/sandwiches/portrait/anchors.webp"
+      },
+      "anchorStep": 32
+    }
+  },
+  "hamburguesas": {
+    "title": "Hamburguesa",
+    "accent": "Pozo.",
+    "caption": "La corona de pan baja despacio hasta cerrar las capas de la hamburguesa.",
+    "steps": [
+      "La base",
+      "Las capas",
+      "La corona"
+    ],
+    "alt": "La tapa de pan se posa sobre las capas de la hamburguesa Pozo.",
+    "poster": "/cocina/hamburguesas.webp",
+    "frames": {
+      "count": 120,
+      "columns": 2,
+      "rows": 4,
+      "guideColumns": 4,
+      "guideStep": 8,
+      "start": "/preparaciones/hamburguesas/start.webp",
+      "wide": {
+        "width": 720,
+        "height": 450,
+        "guide": "/preparaciones/hamburguesas/wide/guide.webp",
+        "sheets": [
+          "/preparaciones/hamburguesas/wide/sheet-00.webp",
+          "/preparaciones/hamburguesas/wide/sheet-01.webp",
+          "/preparaciones/hamburguesas/wide/sheet-02.webp",
+          "/preparaciones/hamburguesas/wide/sheet-03.webp",
+          "/preparaciones/hamburguesas/wide/sheet-04.webp",
+          "/preparaciones/hamburguesas/wide/sheet-05.webp",
+          "/preparaciones/hamburguesas/wide/sheet-06.webp",
+          "/preparaciones/hamburguesas/wide/sheet-07.webp",
+          "/preparaciones/hamburguesas/wide/sheet-08.webp",
+          "/preparaciones/hamburguesas/wide/sheet-09.webp",
+          "/preparaciones/hamburguesas/wide/sheet-10.webp",
+          "/preparaciones/hamburguesas/wide/sheet-11.webp",
+          "/preparaciones/hamburguesas/wide/sheet-12.webp",
+          "/preparaciones/hamburguesas/wide/sheet-13.webp",
+          "/preparaciones/hamburguesas/wide/sheet-14.webp"
+        ],
+        "anchors": "/preparaciones/hamburguesas/wide/anchors.webp"
+      },
+      "portrait": {
+        "width": 352,
+        "height": 440,
+        "guide": "/preparaciones/hamburguesas/portrait/guide.webp",
+        "sheets": [
+          "/preparaciones/hamburguesas/portrait/sheet-00.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-01.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-02.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-03.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-04.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-05.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-06.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-07.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-08.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-09.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-10.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-11.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-12.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-13.webp",
+          "/preparaciones/hamburguesas/portrait/sheet-14.webp"
+        ],
+        "anchors": "/preparaciones/hamburguesas/portrait/anchors.webp"
+      },
+      "anchorStep": 32
+    }
+  },
+  "gratinados": {
+    "title": "Pollo",
+    "accent": "gratinado.",
+    "caption": "La cuchara rompe la costra dorada. Cuando sube el primer bocado, el queso se estira.",
+    "steps": [
+      "El gratinado",
+      "La cuchara",
+      "El bocado"
+    ],
+    "alt": "Una cuchara levanta pollo y hebras de queso por encima de una cazuela.",
+    "poster": "/cocina/gratinados.webp",
+    "frames": {
+      "count": 120,
+      "columns": 2,
+      "rows": 4,
+      "guideColumns": 4,
+      "guideStep": 8,
+      "start": "/preparaciones/gratinados/start.webp",
+      "wide": {
+        "width": 720,
+        "height": 450,
+        "guide": "/preparaciones/gratinados/wide/guide.webp",
+        "sheets": [
+          "/preparaciones/gratinados/wide/sheet-00.webp",
+          "/preparaciones/gratinados/wide/sheet-01.webp",
+          "/preparaciones/gratinados/wide/sheet-02.webp",
+          "/preparaciones/gratinados/wide/sheet-03.webp",
+          "/preparaciones/gratinados/wide/sheet-04.webp",
+          "/preparaciones/gratinados/wide/sheet-05.webp",
+          "/preparaciones/gratinados/wide/sheet-06.webp",
+          "/preparaciones/gratinados/wide/sheet-07.webp",
+          "/preparaciones/gratinados/wide/sheet-08.webp",
+          "/preparaciones/gratinados/wide/sheet-09.webp",
+          "/preparaciones/gratinados/wide/sheet-10.webp",
+          "/preparaciones/gratinados/wide/sheet-11.webp",
+          "/preparaciones/gratinados/wide/sheet-12.webp",
+          "/preparaciones/gratinados/wide/sheet-13.webp",
+          "/preparaciones/gratinados/wide/sheet-14.webp"
+        ],
+        "anchors": "/preparaciones/gratinados/wide/anchors.webp"
+      },
+      "portrait": {
+        "width": 352,
+        "height": 440,
+        "guide": "/preparaciones/gratinados/portrait/guide.webp",
+        "sheets": [
+          "/preparaciones/gratinados/portrait/sheet-00.webp",
+          "/preparaciones/gratinados/portrait/sheet-01.webp",
+          "/preparaciones/gratinados/portrait/sheet-02.webp",
+          "/preparaciones/gratinados/portrait/sheet-03.webp",
+          "/preparaciones/gratinados/portrait/sheet-04.webp",
+          "/preparaciones/gratinados/portrait/sheet-05.webp",
+          "/preparaciones/gratinados/portrait/sheet-06.webp",
+          "/preparaciones/gratinados/portrait/sheet-07.webp",
+          "/preparaciones/gratinados/portrait/sheet-08.webp",
+          "/preparaciones/gratinados/portrait/sheet-09.webp",
+          "/preparaciones/gratinados/portrait/sheet-10.webp",
+          "/preparaciones/gratinados/portrait/sheet-11.webp",
+          "/preparaciones/gratinados/portrait/sheet-12.webp",
+          "/preparaciones/gratinados/portrait/sheet-13.webp",
+          "/preparaciones/gratinados/portrait/sheet-14.webp"
+        ],
+        "anchors": "/preparaciones/gratinados/portrait/anchors.webp"
+      },
+      "anchorStep": 32
+    }
+  },
+  "pizzas": {
+    "title": "Pizza",
+    "accent": "pepperoni.",
+    "caption": "La masa gira bajo la salsa. Cae el pepperoni y el rallador deja la última lluvia de queso.",
+    "steps": [
+      "La base",
+      "El giro",
+      "El queso"
+    ],
+    "alt": "Una pizza gira mientras se añaden salsa y pepperoni. Una mano ralla queso sobre la pizza.",
+    "poster": "/cocina/pizzas.webp",
+    "frames": {
+      "count": 144,
+      "columns": 2,
+      "rows": 4,
+      "guideColumns": 4,
+      "guideStep": 8,
+      "start": "/preparaciones/pizzas/start.webp",
+      "wide": {
+        "width": 720,
+        "height": 450,
+        "guide": "/preparaciones/pizzas/wide/guide.webp",
+        "sheets": [
+          "/preparaciones/pizzas/wide/sheet-00.webp",
+          "/preparaciones/pizzas/wide/sheet-01.webp",
+          "/preparaciones/pizzas/wide/sheet-02.webp",
+          "/preparaciones/pizzas/wide/sheet-03.webp",
+          "/preparaciones/pizzas/wide/sheet-04.webp",
+          "/preparaciones/pizzas/wide/sheet-05.webp",
+          "/preparaciones/pizzas/wide/sheet-06.webp",
+          "/preparaciones/pizzas/wide/sheet-07.webp",
+          "/preparaciones/pizzas/wide/sheet-08.webp",
+          "/preparaciones/pizzas/wide/sheet-09.webp",
+          "/preparaciones/pizzas/wide/sheet-10.webp",
+          "/preparaciones/pizzas/wide/sheet-11.webp",
+          "/preparaciones/pizzas/wide/sheet-12.webp",
+          "/preparaciones/pizzas/wide/sheet-13.webp",
+          "/preparaciones/pizzas/wide/sheet-14.webp",
+          "/preparaciones/pizzas/wide/sheet-15.webp",
+          "/preparaciones/pizzas/wide/sheet-16.webp",
+          "/preparaciones/pizzas/wide/sheet-17.webp"
+        ],
+        "anchors": "/preparaciones/pizzas/wide/anchors.webp"
+      },
+      "portrait": {
+        "width": 352,
+        "height": 440,
+        "guide": "/preparaciones/pizzas/portrait/guide.webp",
+        "sheets": [
+          "/preparaciones/pizzas/portrait/sheet-00.webp",
+          "/preparaciones/pizzas/portrait/sheet-01.webp",
+          "/preparaciones/pizzas/portrait/sheet-02.webp",
+          "/preparaciones/pizzas/portrait/sheet-03.webp",
+          "/preparaciones/pizzas/portrait/sheet-04.webp",
+          "/preparaciones/pizzas/portrait/sheet-05.webp",
+          "/preparaciones/pizzas/portrait/sheet-06.webp",
+          "/preparaciones/pizzas/portrait/sheet-07.webp",
+          "/preparaciones/pizzas/portrait/sheet-08.webp",
+          "/preparaciones/pizzas/portrait/sheet-09.webp",
+          "/preparaciones/pizzas/portrait/sheet-10.webp",
+          "/preparaciones/pizzas/portrait/sheet-11.webp",
+          "/preparaciones/pizzas/portrait/sheet-12.webp",
+          "/preparaciones/pizzas/portrait/sheet-13.webp",
+          "/preparaciones/pizzas/portrait/sheet-14.webp",
+          "/preparaciones/pizzas/portrait/sheet-15.webp",
+          "/preparaciones/pizzas/portrait/sheet-16.webp",
+          "/preparaciones/pizzas/portrait/sheet-17.webp"
+        ],
+        "anchors": "/preparaciones/pizzas/portrait/anchors.webp"
+      },
+      "anchorStep": 32
+    }
+  },
+  "platos": {
+    "title": "Chuletón",
+    "accent": "al punto.",
+    "caption": "Los últimos granos de sal gruesa caen sobre la superficie tostada del chuletón.",
+    "steps": [
+      "La pieza",
+      "La sal",
+      "El acabado"
+    ],
+    "alt": "Granos de sal gruesa caen sobre un chuletón.",
+    "poster": "/cocina/platos.webp",
+    "frames": {
+      "count": 120,
+      "columns": 2,
+      "rows": 4,
+      "guideColumns": 4,
+      "guideStep": 8,
+      "start": "/preparaciones/platos/start.webp",
+      "wide": {
+        "width": 720,
+        "height": 450,
+        "guide": "/preparaciones/platos/wide/guide.webp",
+        "sheets": [
+          "/preparaciones/platos/wide/sheet-00.webp",
+          "/preparaciones/platos/wide/sheet-01.webp",
+          "/preparaciones/platos/wide/sheet-02.webp",
+          "/preparaciones/platos/wide/sheet-03.webp",
+          "/preparaciones/platos/wide/sheet-04.webp",
+          "/preparaciones/platos/wide/sheet-05.webp",
+          "/preparaciones/platos/wide/sheet-06.webp",
+          "/preparaciones/platos/wide/sheet-07.webp",
+          "/preparaciones/platos/wide/sheet-08.webp",
+          "/preparaciones/platos/wide/sheet-09.webp",
+          "/preparaciones/platos/wide/sheet-10.webp",
+          "/preparaciones/platos/wide/sheet-11.webp",
+          "/preparaciones/platos/wide/sheet-12.webp",
+          "/preparaciones/platos/wide/sheet-13.webp",
+          "/preparaciones/platos/wide/sheet-14.webp"
+        ],
+        "anchors": "/preparaciones/platos/wide/anchors.webp"
+      },
+      "portrait": {
+        "width": 352,
+        "height": 440,
+        "guide": "/preparaciones/platos/portrait/guide.webp",
+        "sheets": [
+          "/preparaciones/platos/portrait/sheet-00.webp",
+          "/preparaciones/platos/portrait/sheet-01.webp",
+          "/preparaciones/platos/portrait/sheet-02.webp",
+          "/preparaciones/platos/portrait/sheet-03.webp",
+          "/preparaciones/platos/portrait/sheet-04.webp",
+          "/preparaciones/platos/portrait/sheet-05.webp",
+          "/preparaciones/platos/portrait/sheet-06.webp",
+          "/preparaciones/platos/portrait/sheet-07.webp",
+          "/preparaciones/platos/portrait/sheet-08.webp",
+          "/preparaciones/platos/portrait/sheet-09.webp",
+          "/preparaciones/platos/portrait/sheet-10.webp",
+          "/preparaciones/platos/portrait/sheet-11.webp",
+          "/preparaciones/platos/portrait/sheet-12.webp",
+          "/preparaciones/platos/portrait/sheet-13.webp",
+          "/preparaciones/platos/portrait/sheet-14.webp"
+        ],
+        "anchors": "/preparaciones/platos/portrait/anchors.webp"
+      },
+      "anchorStep": 32
+    }
+  },
+  "platos-por-encargo": {
+    "title": "Paella",
+    "accent": "de mariscos.",
+    "caption": "Del arroz sale vapor y la cuchara levanta la primera ración de paella.",
+    "steps": [
+      "El arroz",
+      "El vapor",
+      "La ración"
+    ],
+    "alt": "Una cuchara sirve arroz de una paella de mariscos que desprende vapor.",
+    "poster": "/cocina/platos-por-encargo.webp",
+    "frames": {
+      "count": 120,
+      "columns": 2,
+      "rows": 4,
+      "guideColumns": 4,
+      "guideStep": 8,
+      "start": "/preparaciones/platos-por-encargo/start.webp",
+      "wide": {
+        "width": 720,
+        "height": 450,
+        "guide": "/preparaciones/platos-por-encargo/wide/guide.webp",
+        "sheets": [
+          "/preparaciones/platos-por-encargo/wide/sheet-00.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-01.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-02.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-03.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-04.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-05.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-06.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-07.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-08.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-09.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-10.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-11.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-12.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-13.webp",
+          "/preparaciones/platos-por-encargo/wide/sheet-14.webp"
+        ],
+        "anchors": "/preparaciones/platos-por-encargo/wide/anchors.webp"
+      },
+      "portrait": {
+        "width": 352,
+        "height": 440,
+        "guide": "/preparaciones/platos-por-encargo/portrait/guide.webp",
+        "sheets": [
+          "/preparaciones/platos-por-encargo/portrait/sheet-00.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-01.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-02.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-03.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-04.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-05.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-06.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-07.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-08.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-09.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-10.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-11.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-12.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-13.webp",
+          "/preparaciones/platos-por-encargo/portrait/sheet-14.webp"
+        ],
+        "anchors": "/preparaciones/platos-por-encargo/portrait/anchors.webp"
+      },
+      "anchorStep": 32
+    }
+  },
+  "postres": {
+    "title": "Helado",
+    "accent": "en copa.",
+    "caption": "Una cinta de vainilla va llenando la copa, vuelta a vuelta, hasta formar la última punta.",
+    "steps": [
+      "La copa",
+      "La espiral",
+      "El remate"
+    ],
+    "alt": "Un dispensador vierte helado de vainilla en espiral dentro de una copa de cristal.",
+    "poster": "/cocina/postres.webp",
+    "frames": {
+      "count": 132,
+      "columns": 2,
+      "rows": 4,
+      "guideColumns": 4,
+      "guideStep": 8,
+      "start": "/preparaciones/postres/start.webp",
+      "wide": {
+        "width": 720,
+        "height": 450,
+        "guide": "/preparaciones/postres/wide/guide.webp",
+        "sheets": [
+          "/preparaciones/postres/wide/sheet-00.webp",
+          "/preparaciones/postres/wide/sheet-01.webp",
+          "/preparaciones/postres/wide/sheet-02.webp",
+          "/preparaciones/postres/wide/sheet-03.webp",
+          "/preparaciones/postres/wide/sheet-04.webp",
+          "/preparaciones/postres/wide/sheet-05.webp",
+          "/preparaciones/postres/wide/sheet-06.webp",
+          "/preparaciones/postres/wide/sheet-07.webp",
+          "/preparaciones/postres/wide/sheet-08.webp",
+          "/preparaciones/postres/wide/sheet-09.webp",
+          "/preparaciones/postres/wide/sheet-10.webp",
+          "/preparaciones/postres/wide/sheet-11.webp",
+          "/preparaciones/postres/wide/sheet-12.webp",
+          "/preparaciones/postres/wide/sheet-13.webp",
+          "/preparaciones/postres/wide/sheet-14.webp",
+          "/preparaciones/postres/wide/sheet-15.webp",
+          "/preparaciones/postres/wide/sheet-16.webp"
+        ],
+        "anchors": "/preparaciones/postres/wide/anchors.webp"
+      },
+      "portrait": {
+        "width": 352,
+        "height": 440,
+        "guide": "/preparaciones/postres/portrait/guide.webp",
+        "sheets": [
+          "/preparaciones/postres/portrait/sheet-00.webp",
+          "/preparaciones/postres/portrait/sheet-01.webp",
+          "/preparaciones/postres/portrait/sheet-02.webp",
+          "/preparaciones/postres/portrait/sheet-03.webp",
+          "/preparaciones/postres/portrait/sheet-04.webp",
+          "/preparaciones/postres/portrait/sheet-05.webp",
+          "/preparaciones/postres/portrait/sheet-06.webp",
+          "/preparaciones/postres/portrait/sheet-07.webp",
+          "/preparaciones/postres/portrait/sheet-08.webp",
+          "/preparaciones/postres/portrait/sheet-09.webp",
+          "/preparaciones/postres/portrait/sheet-10.webp",
+          "/preparaciones/postres/portrait/sheet-11.webp",
+          "/preparaciones/postres/portrait/sheet-12.webp",
+          "/preparaciones/postres/portrait/sheet-13.webp",
+          "/preparaciones/postres/portrait/sheet-14.webp",
+          "/preparaciones/postres/portrait/sheet-15.webp",
+          "/preparaciones/postres/portrait/sheet-16.webp"
+        ],
+        "anchors": "/preparaciones/postres/portrait/anchors.webp"
+      },
+      "anchorStep": 32
+    }
+  }
+}
