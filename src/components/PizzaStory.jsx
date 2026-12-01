@@ -130,6 +130,7 @@ export default function PizzaStory() {
     const media = gsap.matchMedia();
     media.add({
       small: '(max-width: 760px) and (orientation: portrait)',
+      tablet: '(min-width: 761px) and (max-width: 980px)',
       short: '(max-height: 480px)',
       reduced: '(prefers-reduced-motion: reduce)',
       always: 'all',
@@ -148,6 +149,7 @@ export default function PizzaStory() {
       const paintSauce = () => spiral.draw(spread.value);
       spiral.tomato.addEventListener('load', paintSauce);
       const homeX = small ? 54 : 73, homeY = small ? 64 : 48;
+      const finishX = small ? 50 : conditions.tablet ? 69 : homeX;
       const assemblyY = small ? 54 : short ? 55 : 55;
       const ovenY = small ? 67 : 69, finishY = small ? 65 : 51;
       gsap.set(camera, { x: 0, y: 0, xPercent: homeX, yPercent: homeY });
@@ -192,7 +194,7 @@ export default function PizzaStory() {
         .to(cooked, { scale: 0.94, rotation: 0, duration: 0.107 }, 0.734)
         .to(oven, { autoAlpha: 0, y: -20, duration: 0.055 }, 0.837)
         .to(select('.set-serve'), { yPercent: 0, duration: 0.105 }, 0.849)
-        .to(camera, { xPercent: small ? 50 : homeX, yPercent: finishY, duration: 0.111 }, 0.858)
+        .to(camera, { xPercent: finishX, yPercent: finishY, duration: 0.111 }, 0.858)
         .to(cooked, { scale: small ? 0.94 : 1.08, rotation: small ? -6 : -8, duration: 0.14 }, 0.85)
         .to(cast, { autoAlpha: 0.42, scaleX: 0.96, duration: 0.095 }, 0.87)
         .fromTo(serve, { y: 22 }, { y: 0, autoAlpha: 1, duration: 0.065 }, 0.918)
