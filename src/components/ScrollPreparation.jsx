@@ -5,8 +5,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { createPreparationRenderer } from '../utils/preparationFrames';
 
-const overlayLayout = '(max-width: 800px), (max-width: 950px) and (max-height: 500px) and (hover: none)';
-const portraitCrop = '(max-width: 800px) and (max-aspect-ratio: 2/3)';
+const mobileLayout = '(max-width: 800px), (max-width: 950px) and (max-height: 500px) and (hover: none)';
 
 export default function ScrollPreparation({ scene }) {
   const side = useRef(null), canvas = useRef(null), phases = useRef(null);
@@ -16,15 +15,14 @@ export default function ScrollPreparation({ scene }) {
     if (!host || !art || !frames) return;
     gsap.registerPlugin(ScrollTrigger);
     const media = gsap.matchMedia();
-    media.add({ motion: '(prefers-reduced-motion: no-preference)', overlay: overlayLayout, portrait: portraitCrop }, ({ conditions }) => {
-      if (!conditions.motion) return;
-      const profile = conditions.portrait ? frames.portrait : frames.wide;
+    media.add({ motion: '(prefers-reduced-motion: no-preference)', mobile: mobileLayout }, ({ conditions }) => {
+      if (!conditions.motion || conditions.mobile) return;
       const playhead = { frame: 0 };
       const last = frames.count - 1;
-      const labels = conditions.overlay ? [] : Array.from(phases.current.children);
+      const labels = Array.from(phases.current.children);
       let visible = false, near = false, repaint = 0, phase = -1, fill = -1;
 
-      const renderer = createPreparationRenderer(art, frames, profile, () => {
+      const renderer = createPreparationRenderer(art, frames, frames.wide, () => {
         if (visible && !repaint) repaint = requestAnimationFrame(() => { repaint = 0; paint(); });
       });
       if (!renderer) return;
@@ -51,7 +49,7 @@ export default function ScrollPreparation({ scene }) {
       const header = document.querySelector('.site-header');
       const rail = host.parentElement.querySelector('.category-bar');
       const navigationHeight = () => header.offsetHeight + rail.offsetHeight;
-      const room = () => conditions.overlay ? sticky.offsetHeight : document.documentElement.clientHeight - navigationHeight();
+      const room = () => document.documentElement.clientHeight - navigationHeight();
       const motion = gsap.to(playhead, { frame: last, duration: 1, ease: 'none', paused: true, onUpdate: paint });
       const prepare = self => renderer.prepare(self.progress * last, self.direction || 1);
       const scroll = ScrollTrigger.create({
@@ -66,16 +64,15 @@ export default function ScrollPreparation({ scene }) {
         renderer.setVisible(visible);
         if (visible) { prepare(scroll); paint(); }
       }
+      const lookAhead = 400;
       const box = sticky.getBoundingClientRect();
-      near = box.bottom >= -160 && box.top <= document.documentElement.clientHeight + 160;
+      near = box.bottom >= -lookAhead && box.top <= document.documentElement.clientHeight + lookAhead;
       visibility();
       const observer = new IntersectionObserver(([entry]) => {
         near = entry.isIntersecting;
         visibility();
-      }, { rootMargin: '160px 0px' });
+      }, { rootMargin: lookAhead + 'px 0px' });
       observer.observe(sticky);
-      // The sticky mobile stage uses svh. A collapsing URL bar must not change
-      // the frame under the reader's finger or trigger a canvas reallocation.
       let width = host.offsetWidth, height = host.offsetHeight;
       const resize = new ResizeObserver(() => {
         if (width === host.offsetWidth && height === host.offsetHeight) return;

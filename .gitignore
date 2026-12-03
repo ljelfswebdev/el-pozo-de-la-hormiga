@@ -10,3 +10,4 @@ generated_images/
 !.env.example
 entrega/
 *.log
+.vercel

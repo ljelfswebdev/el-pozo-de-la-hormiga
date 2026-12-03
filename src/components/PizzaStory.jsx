@@ -77,7 +77,7 @@ function makeSpiral(stage) {
   const canvas = stage.querySelector('.sauce-spiral');
   const tomato = stage.querySelector('.top-tomato');
   const context = canvas.getContext('2d');
-  const size = matchMedia('(min-width: 761px)').matches ? 800 : 540;
+  const size = 960;
   canvas.width = canvas.height = size;
   const steps = 180;
   const path = Array.from({ length: steps + 1 }, (_, i) => {
@@ -152,6 +152,8 @@ export default function PizzaStory() {
       const finishX = small ? 50 : conditions.tablet ? 69 : homeX;
       const assemblyY = small ? 54 : short ? 55 : 55;
       const ovenY = small ? 67 : 69, finishY = small ? 65 : 51;
+      // Keep 2D photo transforms consistent between moving and settled poses.
+      gsap.set([...camera, ...boule, ...cooked, ...select('.falling-piece'), ...select('.pizza-set')], { force3D: false });
       gsap.set(camera, { x: 0, y: 0, xPercent: homeX, yPercent: homeY });
       gsap.set([intro, serve], { y: 0, yPercent: small ? 0 : -50 });
       gsap.set(plane, { autoAlpha: 0, scale: 0.68, rotationX: 66, rotationZ: -26 });
@@ -276,8 +278,8 @@ export default function PizzaStory() {
       <PizzaArtwork />
       <div className="story-panel chapter-intro" aria-hidden="false">
         <p className="story-eyebrow"><i />Desde nuestra cocina</p>
-        <h1 className="story-title">Así nace<br />una <em>pizza.</em></h1>
-        <p className="story-description">De una bola de masa al primer bocado. Entra en la cocina de El Pozo.</p>
+        <h1 className="story-title">La carta<br />del <em>Pozo</em></h1>
+        <p className="story-description">Prueba nuestras pizzas caseras</p>
         <a className="story-button" href="#carta">Ver la carta <ArrowUpRight size={18} /></a>
       </div>
       <div className="story-panel chapter-ingredients" aria-hidden="true" inert>
