@@ -5,11 +5,8 @@
   --prep-travel:clamp(17rem,62svh,38rem);
   scroll-margin-top:var(--header-height); background:var(--paper);
 }
-.menu-masthead { display:flex; justify-content:space-between; align-items:end; gap:1.3rem; padding-block:clamp(1.45rem,3.2vw,3rem) clamp(1.2rem,2.4vw,2rem); }
+.menu-masthead { padding-block:clamp(1.45rem,3.2vw,3rem) clamp(1.2rem,2.4vw,2rem); }
 .menu-masthead h1 { margin-top:.28rem; }
-.menu-hours { display:flex; align-items:start; gap:.65rem; }
-.menu-hours svg { color:var(--red); margin-top:.2rem; flex-shrink:0; }
-.menu-hours .hours-label { display:block; }
 .price-rail.category-bar { z-index:22; border-top:1px solid var(--line); background:var(--paper); }
 .rail-layout { display:flex; align-items:stretch; gap:.4rem; }
 .rail-layout .category-navigation { min-width:0; flex:1; }
@@ -58,14 +55,9 @@
 .mobile-menu-rail,.mobile-menu-list { display:none; }
 
 @media (max-width:800px), (max-width:950px) and (max-height:500px) and (hover:none) {
-  .menu-masthead { padding-block:1.15rem .95rem; gap:.6rem; align-items:center; }
+  .menu-masthead { padding-block:1.15rem .95rem; }
   .menu-masthead .eyebrow { display:none; }
   .menu-masthead h1 { margin:0; }
-  .menu-hours { gap:.28rem; }
-  .menu-hours svg { width:15px; height:15px; margin-top:.1rem; }
-  .menu-hours .hours-label { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
-  .menu-hours .hours { display:flex; align-items:start; flex-direction:column; gap:.1rem; }
-  .menu-hours .hours-period + .hours-period::before { display:none; }
 
   .menu-area > .category-bar,.menu-area > .category-layout,.desktop-menu-fallback { display:none; }
 

@@ -16,12 +16,11 @@
 .site-header .order-button { background:#983026; color:#fff5e5; border-radius:4rem; gap:.65rem; padding-inline:1.15rem; min-height:44px; }
 .site-header a:focus-visible { outline-color:var(--red); }
 .menu-intro { background:#f6f0e2; }
-.menu-masthead { padding-block:clamp(2.9rem,6.5vw,6.5rem) clamp(1.55rem,3.8vw,3.9rem); align-items:end; }
+.menu-masthead { padding-block:clamp(2.9rem,6.5vw,6.5rem) clamp(1.55rem,3.8vw,3.9rem); }
 .carta-location { color:var(--red-dark); font-size:.73rem; font-weight:730; line-height:1.4; letter-spacing:.12em; text-transform:uppercase; }
 .menu-masthead h2 { margin:.57rem 0 0; font:540 clamp(3.8rem,6.7vw,6.4rem)/1.02 "Playfair Display",Georgia,serif; letter-spacing:-.07em; }
 .menu-masthead h2 em { font-weight:500; color:var(--red-dark); }
 .carta-prompt { margin-top:.65rem; }
-.menu-hours { padding-bottom:.32rem; }
 .price-rail.category-bar { background:#f6f0e2; box-shadow:0 2px 8px #39271309; }
 .price-rail .tab-list button { font-size:.875rem; }
 .price-copy .menu-heading h2 { font-family:"Playfair Display",Georgia,serif; font-weight:550; letter-spacing:-.058em; }
@@ -38,7 +37,6 @@
   .menu-masthead { padding-block:2.2rem 1.5rem; }
   .menu-masthead h2 { font-size:clamp(2.7rem,8.7vw,4.1rem); }
   .carta-location { font-size:.61rem; letter-spacing:.075em; }
-  .menu-hours { padding-bottom:.16rem; }
 }
 @media (max-width:355px) {
   .header-inner { gap:.24rem; }
