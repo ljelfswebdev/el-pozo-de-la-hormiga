@@ -25,7 +25,6 @@
 .price-rail .tab-list button { font-size:.875rem; }
 .price-copy .menu-heading h2 { font-family:"Playfair Display",Georgia,serif; font-weight:550; letter-spacing:-.058em; }
 .prep-art { border-radius:.33rem; }
-.dish-count { font-size:.71rem; letter-spacing:.14em; }
 .site-footer { background:#2b211c; }
 #contacto { scroll-margin-top:var(--header-height); }
 @media (max-width:760px) {

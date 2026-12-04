@@ -44,7 +44,6 @@ export default function Menu({ categories }) {
       role="tabpanel" aria-labelledby={'tab-'+selected} tabIndex={0} data-short={category.items.length <= 7 ? 'true' : undefined}>
       <div className="price-copy">
         <header className="menu-heading">
-          <p className="dish-count"><i aria-hidden="true" />{category.items.length} {category.items.length === 1 ? 'plato' : 'platos'}</p>
           <h2>{category.name}</h2>
         </header>
         <MenuCategory category={category} singleColumn showHeading={false} />

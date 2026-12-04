@@ -28,8 +28,6 @@
 .category-layout:not(.has-preparation) { display:block; min-height:0; }
 .price-copy { grid-column:1; grid-row:1; min-width:0; padding-block:clamp(1.7rem,3.2vw,3.6rem) clamp(2.4rem,5.3vw,5rem); }
 .menu-heading { padding-bottom:clamp(1rem,2.15vw,2rem); border-bottom:1px solid var(--line); }
-.dish-count { display:flex; gap:.65rem; align-items:center; color:var(--red-dark); margin-bottom:.5rem; }
-.dish-count i { width:1.8rem; height:2px; display:block; background:currentColor; }
 .price-copy .menu-columns { grid-template-columns:minmax(0,1fr); align-items:stretch; }
 .price-copy .menu-row,.price-copy .size-table tbody tr { border-bottom:1px solid var(--line); }
 .price-copy .menu-row { padding-block:clamp(.85rem,1.35vw,1.25rem); }

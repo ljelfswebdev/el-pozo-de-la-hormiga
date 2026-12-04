@@ -27,7 +27,6 @@ export default function MenuCategory({ category, singleColumn = false, showHeadi
       {showHeading && <div className="category-heading flex items-center">
         <h2>{category.name}</h2>
         <span className="heading-line" aria-hidden="true" />
-        <span className="item-count">{category.items.length} {category.items.length === 1 ? 'plato' : 'platos'}</span>
         <Ant className="heading-ant" />
       </div>}
       <div className="menu-columns grid items-start">

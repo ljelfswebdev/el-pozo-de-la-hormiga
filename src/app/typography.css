@@ -7,7 +7,7 @@ h1, h2, p { margin: 0; }
 .intro h1, .category-heading h2, .order-dialog h2, .footer-grid h2 { font-family: "Playfair Display", Georgia, serif; }
 .intro h1 { font-weight: 500; font-size: clamp(3.4rem, 6vw, 5.65rem); line-height: 1.05; letter-spacing: -.059em; }
 .intro h1 em, .order-dialog h2 em { color: var(--red); font-weight: 500; }
-.eyebrow, .item-count { font-size: .77rem; font-weight: 730; line-height: 1.35; letter-spacing: .15em; text-transform: uppercase; }
+.eyebrow { font-size: .77rem; font-weight: 730; line-height: 1.35; letter-spacing: .15em; text-transform: uppercase; }
 .eyebrow { display: flex; align-items: center; gap: .65rem; color: var(--red-dark); }
 .red-rule { width: 1.75rem; height: 2px; background: currentColor; }
 .intro-description { font-size: clamp(1rem, 1.2vw, 1.12rem); line-height: 1.48; }
@@ -21,13 +21,12 @@ h1, h2, p { margin: 0; }
 .order-dialog h2 { font-weight: 500; font-size: clamp(2.45rem, 6vw, 3.1rem); letter-spacing: -.04em; line-height: 1.1; }
 @media (max-width: 38.75rem) {
   .intro h1 { font-size: clamp(2.8rem, 12vw, 4.1rem); }
-  .eyebrow, .item-count { font-size: .75rem; }
+  .eyebrow { font-size: .75rem; }
 }
 
 .menu-masthead h1 { font-size:clamp(2.65rem,4.85vw,5.25rem); line-height:1.03; letter-spacing:-.07em; font-weight:640; }
 .menu-masthead em,.prep-name em { font:italic 500 1em/1.05 "Playfair Display",Georgia,serif; letter-spacing:-.069em; }
 .menu-heading h2 { font-size:clamp(2.55rem,4.25vw,4.85rem); line-height:1.04; letter-spacing:-.072em; font-weight:650; overflow-wrap:break-word; }
-.dish-count { font-size:.8rem; font-weight:700; line-height:1.15; letter-spacing:.075em; text-transform:uppercase; }
 .prep-name { font-size:clamp(1.55rem,2.65vw,2.8rem); line-height:1.06; letter-spacing:-.06em; font-weight:640; }
 .prep-phases li { font-size:.875rem; font-weight:540; line-height:1.25; }
 @media (max-width:800px), (max-width:950px) and (max-height:500px) and (hover:none) {
