@@ -109,6 +109,7 @@
 .chapter-button[aria-current] { font-weight:740; }
 .chapter-button[aria-current] span { text-decoration:underline; text-decoration-thickness:1.5px; text-underline-offset:.32rem; }
 .story-controls :focus-visible { outline-color:currentColor; }
+.story-stage-marker,.story-mobile-action { display:none; }
 @media (prefers-reduced-motion:no-preference) {
   .chapter-intro .story-title { animation:pizza-title-in .72s cubic-bezier(.19,1,.22,1) both; }
   .dough-boule img { animation:pizza-art-in .85s cubic-bezier(.19,1,.22,1) both; }
@@ -121,7 +122,10 @@
   .ingredient-notes span::after,.ingredient-notes .note-mozzarella::before { width:3.3rem; }
 }
 @media (max-width:760px) and (orientation:portrait) {
-  .pizza-story { --pizza-size:min(83vw,43svh,27rem); }
+  .pizza-story {
+    --pizza-size:min(83vw,43svh,27rem);
+    --dough-rise:clamp(0px,calc((730px - 100svh) * .18),1.65rem);
+  }
   .pizza-story[data-mode=scroll] { height:calc(var(--screen) + 224svh); }
   .pizza-stage { min-height:28rem; }
   .pizza-camera { transform:translate3d(54%,64%,0); }
@@ -130,19 +134,38 @@
   .story-eyebrow i { width:1.4rem; }
   .story-title { font-size:clamp(3.5rem,min(13.6vw,8.9svh),6rem); line-height:.99; letter-spacing:-.065em; }
   .story-description { font-size:clamp(.91rem,3.6vw,1.05rem); line-height:1.42; margin-top:.73rem; max-width:31ch; }
-  .story-button { min-height:44px; font-size:.85rem; margin-top:.82rem; padding:.55rem 1.02rem; gap:1.1rem; }
+  .story-panel .story-button { display:none; }
   .chapter-ingredients,.chapter-oven { top:clamp(1.65rem,6svh,4.25rem); }
   .story-secondary { font-size:clamp(2.85rem,10vw,4.8rem); }
   .dough-boule { width:76%; left:12%; }
+  .dough-boule,.dough-shadow { translate:9vw calc(-1 * var(--dough-rise)); }
+  .story-stage-marker {
+    position:absolute; z-index:2; left:var(--gutter); top:calc(64% - var(--dough-rise));
+    display:grid; justify-items:start; gap:.2rem; transform:translateY(-50%);
+    color:#5f5043; font-size:.72rem; visibility:hidden;
+  }
+  .pizza-story[data-chapter="0"] .story-stage-marker { visibility:visible; }
+  .story-stage-marker span { color:var(--red-dark); font:500 clamp(1.6rem,5.5vw,2.45rem)/1 "Playfair Display",Georgia,serif; }
+  .story-stage-marker::after { content:""; width:1.6rem; height:1px; margin-top:.24rem; background:var(--red-dark); }
   .set-oven img { object-position:34% 50%; }
   .ingredient-notes span { font-size:.93rem; gap:.25rem; }
   .ingredient-notes span::after,.ingredient-notes .note-mozzarella::before { width:1.5rem; }
   .note-tomato { left:var(--gutter); right:auto; top:calc(54% - var(--pizza-size)*.52 - 1.4rem); }
   .note-mozzarella { left:auto; right:var(--gutter); top:calc(54% - var(--pizza-size)*.52 - 1.4rem); }
   .note-basil { left:var(--gutter); right:auto; top:calc(54% + var(--pizza-size)*.49 + .32rem); }
-  .story-controls { min-height:54px; }
-  .chapter-selector { gap:.22rem; }
-  .chapter-button { min-width:44px; padding:.4rem .35rem; font-size:.72rem; }
+  .story-controls,[data-mode] .story-controls {
+    display:grid; grid-template-columns:minmax(0,1fr); gap:.25rem; min-height:0;
+    bottom:max(0px,calc(28rem - var(--screen)));
+    padding-bottom:clamp(.65rem,1.55svh,1rem);
+  }
+  .pizza-story:not([data-mode]) .journey-track,
+  .pizza-story:not([data-mode]) .chapter-selector { display:none; }
+  .chapter-selector { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.15rem; }
+  .chapter-button { min-width:0; padding:.4rem .15rem; font-size:.72rem; }
+  .story-mobile-action {
+    display:flex; justify-content:center; gap:.5rem; min-height:44px;
+    margin-top:0; padding:.55rem 1rem; font-size:.9rem;
+  }
 }
 @media (max-width:365px) and (orientation:portrait) {
   .chapter-intro,.chapter-serve { top:1.05rem; }

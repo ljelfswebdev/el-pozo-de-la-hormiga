@@ -272,6 +272,9 @@ export default function PizzaStory() {
   return <section className="pizza-story" id="cocina" aria-label="Así preparamos la pizza" ref={root} data-chapter="0">
     <div className="pizza-stage">
       <PizzaArtwork />
+      <div className="story-stage-marker" aria-hidden="true">
+        <span>01</span>La masa
+      </div>
       <div className="story-panel chapter-intro" aria-hidden="false">
         <h1 className="story-title">La carta<br />del <em>Pozo</em></h1>
         <p className="story-description">Así preparamos nuestras pizzas</p>
@@ -298,6 +301,9 @@ export default function PizzaStory() {
             aria-label={chapter.label} aria-current={i === 0 ? 'step' : undefined}
             onClick={() => controls.current?.go(i)}><span>{chapter.name}</span></button>)}
         </div>
+        <a className="story-button story-mobile-action" href="#carta">
+          Ver la carta <ArrowUpRight size={18} aria-hidden="true" />
+        </a>
       </div>
     </div>
   </section>;

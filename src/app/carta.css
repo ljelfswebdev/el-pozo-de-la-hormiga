@@ -43,3 +43,7 @@
   .brand-home .header-logo-wide { width:6.45rem; }
   .site-header .order-button { font-size:.76rem; padding-inline:.6rem; gap:.25rem; }
 }
+@media (max-width:760px) and (orientation:portrait) {
+  .site-header .order-button { border:1px solid var(--red-dark); background:transparent; color:var(--red-dark); }
+  .site-header .order-button:hover { background:var(--red-dark); color:#fff5e5; }
+}
