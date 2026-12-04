@@ -34,11 +34,10 @@ export default function MobileMenu({ categories }) {
       }
       lastY = y;
 
-      const railHeight = element.offsetHeight;
-      const atMenu = railHeight && list.current.getBoundingClientRect().top - railHeight <= element.getBoundingClientRect().top + 1;
-      if (!atMenu) {
+      const atDishes = element.offsetHeight && list.current.getBoundingClientRect().top <= element.getBoundingClientRect().top + 1;
+      if (!atDishes) {
         delete element.dataset.hidden;
-      } else if (jumping || !direction || (direction > 0 && y - turningPoint >= 10)) {
+      } else if (jumping || (direction > 0 && y - turningPoint >= 10)) {
         element.dataset.hidden = '';
       } else if (direction < 0 && turningPoint - y >= 10) {
         delete element.dataset.hidden;

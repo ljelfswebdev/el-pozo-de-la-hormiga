@@ -37,7 +37,7 @@ export default function Menu({ categories }) {
 
   if (!category) return <section id="carta" className="container"><p className="empty-menu">Consulta nuestra carta por teléfono.</p></section>;
   return <section id="carta" ref={menu} className="menu-area" aria-labelledby="menu-title" tabIndex={-1}>
-    <RestaurantIntro categories={categories} />
+    <RestaurantIntro />
     <MobileMenu categories={categories} />
     <MenuTabs categories={categories} selected={selected} onSelect={select} />
     <div className={'category-layout' + (scene ? ' has-preparation' : '')} ref={panel} id={'panel-'+selected}

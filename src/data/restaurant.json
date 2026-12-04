@@ -4,12 +4,13 @@
   "currency": "EUR",
   "phones": ["+34616175559", "+34604405213"],
   "whatsapp": "+34616175559",
+  "directions": "https://www.google.com/maps/search/?api=1&query=El%20Pozo%20de%20la%20Hormiga%2C%20El%20Algar",
   "openingHours": [
     { "opens": "13:00", "closes": "16:00" },
     { "opens": "20:00", "closes": "23:00" }
   ],
   "socials": {
     "instagram": "https://www.instagram.com/pozodelahormiga/",
-    "facebookName": "El Pozo de la Hormiga"
+    "facebook": "https://www.facebook.com/p/El-Pozo-de-la-Hormiga-100063489315738/"
   }
 }

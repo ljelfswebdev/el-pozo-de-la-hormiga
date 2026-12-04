@@ -94,7 +94,7 @@
 .ingredient-notes .note-mozzarella::after { display:none; }
 .story-controls {
   position:absolute; z-index:4; bottom:0; left:var(--hero-gutter); right:var(--hero-gutter); color:#584639;
-  display:none; align-items:center; justify-content:space-between; gap:1rem; min-height:66px;
+  display:none; align-items:center; justify-content:flex-end; min-height:66px;
   transition:color .16s;
 }
 [data-mode] .story-controls { display:flex; }
@@ -104,12 +104,8 @@
 [data-chapter="1"] .journey-track::after { background:#953327; }
 [data-chapter="2"] .journey-track::after { background:#231a16; }
 .journey-fill { display:block; position:relative; z-index:1; height:2px; width:100%; background:currentColor; transform:scaleX(0); transform-origin:left; }
-.journey-next,.chapter-button { color:inherit; min-height:44px; }
-.journey-next { display:inline-flex; align-items:center; gap:.62rem; font-size:.82rem; font-weight:640; }
-.journey-arrow { width:1.9rem; height:1.9rem; display:grid; place-items:center; border:1px solid currentColor; border-radius:50%; }
 .chapter-selector { display:flex; gap:clamp(.2rem,1.1vw,1.2rem); align-items:center; }
-.journey-counter { margin-right:1rem; font-size:.74rem; font-variant-numeric:tabular-nums; letter-spacing:.08em; }
-.chapter-button { position:relative; padding:.5rem .35rem; font-size:.82rem; font-weight:510; }
+.chapter-button { position:relative; color:inherit; min-height:44px; padding:.5rem .35rem; font-size:.82rem; font-weight:510; }
 .chapter-button[aria-current] { font-weight:740; }
 .chapter-button[aria-current] span { text-decoration:underline; text-decoration-thickness:1.5px; text-underline-offset:.32rem; }
 .story-controls :focus-visible { outline-color:currentColor; }
@@ -144,16 +140,11 @@
   .note-tomato { left:var(--gutter); right:auto; top:calc(54% - var(--pizza-size)*.52 - 1.4rem); }
   .note-mozzarella { left:auto; right:var(--gutter); top:calc(54% - var(--pizza-size)*.52 - 1.4rem); }
   .note-basil { left:var(--gutter); right:auto; top:calc(54% + var(--pizza-size)*.49 + .32rem); }
-  .story-controls { min-height:54px; gap:.4rem; }
-  .journey-next { gap:0; }
-  .journey-next-label { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
-  .journey-arrow { width:1.8rem; height:1.8rem; }
+  .story-controls { min-height:54px; }
   .chapter-selector { gap:.22rem; }
   .chapter-button { min-width:44px; padding:.4rem .35rem; font-size:.72rem; }
-  .journey-counter { margin-right:.38rem; font-size:.66rem; }
 }
 @media (max-width:365px) and (orientation:portrait) {
-  .journey-counter { display:none; }
   .chapter-intro,.chapter-serve { top:1.05rem; }
   .story-title { font-size:clamp(2.9rem,13.2vw,3.2rem); }
   .story-description { max-width:30ch; font-size:.88rem; }

@@ -22,7 +22,7 @@ export default function ContactModal() {
 
   return (
     <>
-      <a className="order-button" ref={trigger} href={'tel:' + restaurant.phones[0]} aria-haspopup="dialog" onClick={open}>Haz tu pedido <ArrowUpRight size={15} aria-hidden="true" /></a>
+      <a className="order-button" ref={trigger} href={'tel:' + restaurant.phones[0]} aria-haspopup="dialog" onClick={open}>Contáctanos <ArrowUpRight size={15} aria-hidden="true" /></a>
       <dialog
         className="order-dialog" ref={dialog} aria-labelledby="order-title"
         onClick={(event) => { if (event.target === event.currentTarget) close(); }}
@@ -37,7 +37,7 @@ export default function ContactModal() {
             {restaurant.phones.map(number => (
               <a key={number} href={'tel:' + number}><Phone size={20} aria-hidden="true" /><span>Llamar al {formatPhone(number)}</span></a>
             ))}
-            <a href={whatsappUrl(restaurant.whatsapp)} target="_blank" rel="noreferrer"><WhatsAppIcon /><span>Contactar por WhatsApp</span></a>
+            <a href={whatsappUrl(restaurant.whatsapp)} target="_blank" rel="noreferrer"><WhatsAppIcon /><span>Escribir por WhatsApp</span></a>
           </div>
         </div>
       </dialog>

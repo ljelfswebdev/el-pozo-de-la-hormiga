@@ -1,7 +1,7 @@
 'use client';
 
 import { useLayoutEffect, useRef } from 'react';
-import { ArrowDown, ArrowDownRight, ArrowUpRight } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
@@ -114,8 +114,6 @@ export default function PizzaStory() {
     const story = root.current, stage = story.querySelector('.pizza-stage');
     const panels = [...stage.querySelectorAll('.story-panel')];
     const buttons = [...stage.querySelectorAll('.chapter-button')];
-    const nextLabel = stage.querySelector('.journey-next-label');
-    const counter = stage.querySelector('.chapter-current');
     const spiral = makeSpiral(stage);
     const loaded = new Set();
     const load = group => {
@@ -218,8 +216,6 @@ export default function PizzaStory() {
           if (i === next) button.setAttribute('aria-current', 'step');
           else button.removeAttribute('aria-current');
         });
-        counter.textContent = String(next + 1).padStart(2, '0');
-        nextLabel.textContent = next === 3 ? 'Ver la carta' : manual ? 'Siguiente paso' : 'Sigue la preparación';
       }
       film.eventCallback('onUpdate', () => announce(film.progress()));
       announce(0);
@@ -252,7 +248,7 @@ export default function PizzaStory() {
         if (manual) film.progress(at);
         else window.scrollTo({ top: trigger.start + at * (trigger.end - trigger.start), behavior: 'smooth' });
       }
-      controls.current = { go, next: () => go(current + 1) };
+      controls.current = { go };
       let width = stage.offsetWidth, height = stage.offsetHeight;
       const resize = new ResizeObserver(() => {
         if (width === stage.offsetWidth && height === stage.offsetHeight) return;
@@ -277,9 +273,8 @@ export default function PizzaStory() {
     <div className="pizza-stage">
       <PizzaArtwork />
       <div className="story-panel chapter-intro" aria-hidden="false">
-        <p className="story-eyebrow"><i />Desde nuestra cocina</p>
         <h1 className="story-title">La carta<br />del <em>Pozo</em></h1>
-        <p className="story-description">Prueba nuestras pizzas caseras</p>
+        <p className="story-description">Así preparamos nuestras pizzas</p>
         <a className="story-button" href="#carta">Ver la carta <ArrowUpRight size={18} /></a>
       </div>
       <div className="story-panel chapter-ingredients" aria-hidden="true" inert>
@@ -292,17 +287,13 @@ export default function PizzaStory() {
       </div>
       <div className="story-panel chapter-serve" aria-hidden="true" inert>
         <p className="story-eyebrow"><i />Recién hecha</p>
-        <h2 className="story-title">A la <em>mesa.</em></h2>
+        <h2 className="story-title">A la <em>mesa</em></h2>
         <p className="story-description">La pizza está lista. ¿Qué te apetece pedir?</p>
-        <a className="story-button" href="#carta">Explorar la carta <ArrowDownRight size={18} /></a>
+        <a className="story-button" href="#carta">Ver la carta <ArrowDownRight size={18} /></a>
       </div>
       <div className="story-controls">
         <div className="journey-track" aria-hidden="true"><i className="journey-fill" /></div>
-        <button type="button" className="journey-next" onClick={() => controls.current?.next()}>
-          <span className="journey-arrow"><ArrowDown size={16} /></span><span className="journey-next-label">Sigue la preparación</span>
-        </button>
         <div className="chapter-selector" role="group" aria-label="Pasos de la pizza">
-          <span className="journey-counter" aria-hidden="true"><b className="chapter-current">01</b> / 04</span>
           {chapters.map((chapter, i) => <button type="button" className="chapter-button" key={chapter.name}
             aria-label={chapter.label} aria-current={i === 0 ? 'step' : undefined}
             onClick={() => controls.current?.go(i)}><span>{chapter.name}</span></button>)}

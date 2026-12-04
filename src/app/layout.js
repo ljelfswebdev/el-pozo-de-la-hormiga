@@ -4,8 +4,8 @@ import './pizza-story.css';
 import './carta.css';
 import restaurant from '../data/restaurant.json';
 
-const title = 'Nuestra carta · ' + restaurant.name;
-const description = 'Entra en la cocina de ' + restaurant.name + '. Descubre cómo se prepara la pizza, consulta nuestra carta y haz tu pedido.';
+const title = 'La carta del Pozo · ' + restaurant.name;
+const description = 'Antes de echarle un ojo a la carta, te enseñamos cómo hacemos nuestra pizza estrella, La Hormiga Negra.';
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://el-pozo-de-la-hormiga.vercel.app';
 
 export const metadata = {

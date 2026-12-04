@@ -26,7 +26,7 @@
       {
         "id": "croquetas-jamon",
         "name": "Croquetas jamón",
-        "price": 6
+        "price": 8
       },
       {
         "id": "salchipapas",
@@ -36,12 +36,12 @@
       {
         "id": "patatas-bravas",
         "name": "Patatas bravas",
-        "price": 6.5
+        "price": 6
       },
       {
         "id": "boquerones-fritos",
         "name": "Boquerones fritos",
-        "price": 8
+        "price": 6.5
       },
       {
         "id": "alitas-de-pollo",
@@ -145,7 +145,7 @@
       {
         "id": "fronterizo",
         "name": "Fronterizo",
-        "description": "Lomo y choriza.",
+        "description": "Lomo y chorizo.",
         "prices": {
           "bocadillo": 4.5,
           "montadito": 2.5
